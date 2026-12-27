@@ -1,0 +1,17 @@
+# Core data, splits, TF-IDF baseline & evaluation
+datasets
+numpy
+pandas
+pyarrow
+scikit-learn
+pydantic
+matplotlib
+
+# Gemini API baseline & local .env support
+google-genai
+python-dotenv
+
+# Fine-tuned encoder baseline (install CPU/CUDA torch wheel per your setup)
+torch
+transformers
+accelerate

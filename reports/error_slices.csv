@@ -1,0 +1,2795 @@
+model_key,ticket_id,true_root_cause,pred_root_cause_norm,is_ambiguous,confidence,rationale,text
+zero_shot_api,3ad39b378022e91c,returns,shipping,True,1.0,The customer is dealing with an issue regarding an order in transit and trying to change the delivery/pickup address with the courier.,"Customer: Hi, I need to change the address for the pickup of my ceiling fan order.
+
+Agent: Hello, thank you for contacting BrownBox customer support. I'm sorry to hear that you need to change the pickup address for your ceiling fan order. May I have your order number, please?
+
+Customer: Yes, my order number is 123456.
+
+Agent: Thank you for providing that information. I can see that your order is currently in transit to the original pickup address. However, I can help you change the pickup address for your next order. Can you please provide me with the new address you would like to use?
+
+Customer: I need to change the address for this order. It's urgent, and I can't wait for the next order.
+
+Agent: I understand your situation, and I apologize for any inconvenience this may have caused you. Let me see what I can do to help you. Can you please hold for a moment while I check with our shipping department?
+
+Customer: Okay, I'll hold.
+
+(Agent puts the customer on hold for a few minutes.)
+
+Agent: Thank you for holding. I have spoken with our shipping department, and unfortunately, we are unable to change the pickup address for your current order, as it's already in transit. However, I can help you file a request to redirect the shipment to a new address. Please note that this may result in additional fees and may delay the delivery of your order.
+
+Customer: I can't believe this is happening. I need the ceiling fan urgently, and I can't wait for any delays or additional fees.
+
+Agent: I understand your frustration, and I'm sorry for any inconvenience this may have caused you. Let me see if there are any other options available to help you. Can you please hold for a moment while I check with our logistics team?
+
+Customer: Okay, but please hurry.
+
+(Agent puts the customer on hold for a few minutes.)
+
+Agent: Thank you for holding. I have spoken with our logistics team, and they have informed me that they can attempt to contact the delivery driver to see if they can make a stop at the new address. However, please note that this is not a guaranteed solution, and there may be additional fees involved.
+
+Customer: I don't care about the fees. I just need the ceiling fan delivered to the new address.
+
+Agent: Understood. Let me go ahead and submit the request to our logistics team to contact the delivery driver and attempt to make the change for you. Can you please provide me with the new address and your contact information, in case the driver needs to reach you?
+
+Customer: Yes, the new address is 123 Main Street, and my phone number is 555-1234.
+
+Agent: Thank you for providing that information. I have submitted the request to our logistics team, and they will attempt to contact the driver to make the change for you. Please note that it may take some time for them to get back to us, but we will keep you updated via email or phone.
+
+Customer: Okay, thank you. I hope this works.
+
+Agent: I understand your concern, and I will do my best to help you. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now.
+
+Agent: Alright, please don't hesitate to contact us if you have any further questions or concerns. Thank you for choosing BrownBox, and have a great day.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What do I need to do to change the pickup address for my ceiling fan order?"",
+      ""agent_summary_solution"": ""Although we can't change the pickup address for your current order, I can help you file a request to redirect the shipment to a new address for additional fees, or attempt to contact the delivery driver to make a stop at the new address, also for additional fees.""
+    },
+    {
+      ""customer_summary_question"": ""Can the delivery driver be contacted to make a stop at the new address?"",
+      ""agent_summary_solution"": ""I can submit a request to our logistics team to contact the delivery driver and attempt to make the change for you. Please note that it may take some time for them to get back to us, but we will keep you updated via email or phone.""
+    }
+  ]
+}"
+zero_shot_api,e0ce11d0d93f5179,other,shipping,True,1.0,The customer is contacting support regarding delivery delays and tracking issues with an order that is currently in transit.,"Agent: Thank you for contacting BrownBox customer support. My name is John. How can I assist you today?
+
+Customer: Hi John. I ordered a printer from your website a week ago, but I haven't received it yet. I tried tracking the order, but I'm unable to do so. Can you help me with this?
+
+Agent: I'm sorry to hear that, sir. I understand your concern. May I know your order number, please?
+
+Customer: Sure, it's BB123456.
+
+Agent: Thank you. Let me check the status of your order. (Customer is put on hold) Thank you for waiting, sir. I've checked the status of your order, and it seems that the order is still in transit. Unfortunately, there seems to be a delay in the delivery due to unforeseen circumstances.
+
+Customer: What kind of unforeseen circumstances? And when can I expect to receive my order?
+
+Agent: I'm sorry, sir. I don't have the exact details of the delay, but I can assure you that we're doing everything we can to get your order delivered to you as soon as possible. As for the delivery date, I'm afraid I can't give you an exact date, but I can check with our logistics team to get an estimate. Would you like me to do that?
+
+Customer: Yes, please. I need to know when I can expect to receive my order.
+
+Agent: Sure, sir. Let me check with our logistics team. (Customer is put on hold) Thank you for waiting, sir. I've checked with our logistics team, and they have informed me that your order should be delivered within the next three business days.
+
+Customer: Okay, that's good to know. But I'm still unable to track my order. Can you help me with that?
+
+Agent: I understand, sir. Let me check the tracking details of your order. (Customer is put on hold) Thank you for waiting, sir. I'm sorry to inform you that there seems to be an issue with the tracking information for your order. I apologize for the inconvenience caused. However, I can assure you that your order is still in transit, and you should receive it within the next three business days.
+
+Customer: Alright, I'll wait for the delivery then. But I'm not happy with the delay and the tracking issue. Can you compensate me for the inconvenience caused?
+
+Agent: I'm sorry to hear that, sir. I understand your frustration. Let me check if there's anything we can do to compensate you for the inconvenience caused. (Customer is put on hold) Thank you for waiting, sir. I've checked with my supervisor, and we can offer you a discount code that you can use on your next purchase with us. Would that be acceptable to you?
+
+Customer: Yes, that would be great. Thank you.
+
+Agent: You're welcome, sir. I apologize again for the inconvenience caused. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help, John.
+
+Agent: You're welcome, sir. Have a great day!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the status of my order BB123456 that I placed a week ago?"",
+      ""agent_summary_solution"": ""The order is still in transit and there is a delay in delivery due to unforeseen circumstances. The estimated delivery date is within the next three business days.""
+    },
+    {
+      ""customer_summary_question"": ""Why is there a delay in the delivery of my order?"",
+      ""agent_summary_solution"": ""I'm sorry, but I don't have the exact details of the delay. However, I can assure you that the company is doing everything to get the order delivered as soon as possible.""
+    },
+    {
+      ""customer_summary_question"": ""Can you help me track my order?"",
+      ""agent_summary_solution"": ""I apologize, but there seems to be an issue with the tracking information for your order. However, I can assure you that your order is still in transit and you should receive it within the next three business days.""
+    },
+    {
+      ""customer_summary_question"": ""Can you compensate me for the inconvenience caused?"",
+      ""agent_summary_solution"": ""We can offer you a discount code that you can use on your next purchase with us for the inconvenience caused.""
+    }
+  ]
+}"
+zero_shot_api,d5b393c73ed1ce4b,other,shipping,True,1.0,"The customer is contacting support because their order is delayed despite paying for express shipping, and they are expressing frustration throughout the interaction.","Customer: Hello, I'm calling about my water purifier order. It was supposed to be delivered two days ago, but I haven't received it yet.
+
+Agent: Good afternoon, thank you for contacting BrownBox customer support. My name is John. May I have your name and order number, please?
+
+Customer: My name is Sarah, and my order number is 123456789.
+
+Agent: Thank you, Sarah. Let me check the status of your order. Please hold for a moment.
+
+(Customer is put on hold for a minute.)
+
+Agent: Thank you for waiting, Sarah. I apologize for the delay. It looks like there has been a delay in the delivery of your water purifier. I'm sorry for the inconvenience caused.
+
+Customer: This is ridiculous! I paid for express shipping, and it's already two days late.
+
+Agent: I understand your frustration, Sarah. I will do my best to assist you. Could you please confirm the shipping address?
+
+Customer: Yes, it's 123 Main Street, Anytown, USA.
+
+Agent: Thank you, Sarah. I see that the shipping address is correct. Let me check with the shipping department to see what's causing the delay. Please hold for a moment.
+
+(Customer is put on hold for a minute.)
+
+Agent: Thank you for waiting, Sarah. I have checked with our shipping department, and it looks like there was an issue with the delivery truck that was supposed to deliver your water purifier. We are working to resolve the issue as soon as possible.
+
+Customer: What does that mean? When will I receive my order?
+
+Agent: I'm sorry, Sarah. We are still investigating the issue, but we will do our best to get your water purifier to you as soon as possible. In the meantime, I can offer you a refund for the express shipping fee.
+
+Customer: A refund is not what I want. I need the water purifier urgently. Can you do anything to expedite the shipping?
+
+Agent: I understand, Sarah. Let me check if there are any options available for expedited shipping. Please hold for a moment.
+
+(Customer is put on hold for a minute.)
+
+Agent: Thank you for waiting, Sarah. Unfortunately, we cannot expedite the shipping for your order. However, I can offer you a 15% discount on your next purchase as a gesture of goodwill.
+
+Customer: A discount is not what I want. I need the water purifier urgently. Can I speak to your manager?
+
+Agent: I'm sorry, Sarah. Our manager is currently unavailable. But I assure you that I will do my best to assist you. Can you please provide me with your contact information? I will escalate your concern to our shipping department and have them contact you as soon as possible.
+
+Customer: Okay, my phone number is 555-123-4567 and my email is sarah@email.com.
+
+Agent: Thank you, Sarah. I will escalate your concern to our shipping department and have them contact you as soon as possible. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now.
+
+Agent: Thank you for contacting BrownBox customer support, Sarah. We apologize for any inconvenience caused and appreciate your patience. Have a good day.
+
+Customer: Goodbye.
+
+Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the status of my water purifier order (order number: 123456789) that was supposed to be delivered two days ago?"",
+      ""agent_summary_solution"": ""There has been a delay in the delivery of the water purifier due to an issue with the delivery truck. The agent cannot expedite the shipping but offered a 15% discount on the customer's next purchase and escalated the concern to the shipping department for further assistance.""
+    },
+    {
+      ""customer_summary_question"": ""Can the agent expedite the shipping for the water purifier order?"",
+      ""agent_summary_solution"": ""The agent checked for options to expedite the shipping but could not find any. Instead, the agent offered a 15% discount on the customer's next purchase as a gesture of goodwill.""
+    }
+  ]
+}"
+few_shot_api,d5b393c73ed1ce4b,other,shipping,True,1.0,The customer is complaining about a delivery delay of their water purifier order and issues related to transit and shipping.,"Customer: Hello, I'm calling about my water purifier order. It was supposed to be delivered two days ago, but I haven't received it yet.
+
+Agent: Good afternoon, thank you for contacting BrownBox customer support. My name is John. May I have your name and order number, please?
+
+Customer: My name is Sarah, and my order number is 123456789.
+
+Agent: Thank you, Sarah. Let me check the status of your order. Please hold for a moment.
+
+(Customer is put on hold for a minute.)
+
+Agent: Thank you for waiting, Sarah. I apologize for the delay. It looks like there has been a delay in the delivery of your water purifier. I'm sorry for the inconvenience caused.
+
+Customer: This is ridiculous! I paid for express shipping, and it's already two days late.
+
+Agent: I understand your frustration, Sarah. I will do my best to assist you. Could you please confirm the shipping address?
+
+Customer: Yes, it's 123 Main Street, Anytown, USA.
+
+Agent: Thank you, Sarah. I see that the shipping address is correct. Let me check with the shipping department to see what's causing the delay. Please hold for a moment.
+
+(Customer is put on hold for a minute.)
+
+Agent: Thank you for waiting, Sarah. I have checked with our shipping department, and it looks like there was an issue with the delivery truck that was supposed to deliver your water purifier. We are working to resolve the issue as soon as possible.
+
+Customer: What does that mean? When will I receive my order?
+
+Agent: I'm sorry, Sarah. We are still investigating the issue, but we will do our best to get your water purifier to you as soon as possible. In the meantime, I can offer you a refund for the express shipping fee.
+
+Customer: A refund is not what I want. I need the water purifier urgently. Can you do anything to expedite the shipping?
+
+Agent: I understand, Sarah. Let me check if there are any options available for expedited shipping. Please hold for a moment.
+
+(Customer is put on hold for a minute.)
+
+Agent: Thank you for waiting, Sarah. Unfortunately, we cannot expedite the shipping for your order. However, I can offer you a 15% discount on your next purchase as a gesture of goodwill.
+
+Customer: A discount is not what I want. I need the water purifier urgently. Can I speak to your manager?
+
+Agent: I'm sorry, Sarah. Our manager is currently unavailable. But I assure you that I will do my best to assist you. Can you please provide me with your contact information? I will escalate your concern to our shipping department and have them contact you as soon as possible.
+
+Customer: Okay, my phone number is 555-123-4567 and my email is sarah@email.com.
+
+Agent: Thank you, Sarah. I will escalate your concern to our shipping department and have them contact you as soon as possible. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now.
+
+Agent: Thank you for contacting BrownBox customer support, Sarah. We apologize for any inconvenience caused and appreciate your patience. Have a good day.
+
+Customer: Goodbye.
+
+Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the status of my water purifier order (order number: 123456789) that was supposed to be delivered two days ago?"",
+      ""agent_summary_solution"": ""There has been a delay in the delivery of the water purifier due to an issue with the delivery truck. The agent cannot expedite the shipping but offered a 15% discount on the customer's next purchase and escalated the concern to the shipping department for further assistance.""
+    },
+    {
+      ""customer_summary_question"": ""Can the agent expedite the shipping for the water purifier order?"",
+      ""agent_summary_solution"": ""The agent checked for options to expedite the shipping but could not find any. Instead, the agent offered a 15% discount on the customer's next purchase as a gesture of goodwill.""
+    }
+  ]
+}"
+zero_shot_api,410f242aebdff508,returns,shipping,True,0.9500000000000001,"The customer's primary complaints and prolonged discussions focus on delivery delays, tracking, and transit times for the DSLR camera shipment.","Agent: Hello, thank you for contacting BrownBox Customer Support. My name is Jane. How may I assist you today?
+
+Customer: Hi, I need to change the address for item pick-up for my DSLR camera. I have been trying to do it online, but the website is not working.
+
+Agent: I am sorry to hear that. I can assist you with that. May I know your order number and the new address for pick-up?
+
+Customer: My order number is B12345 and the new address is 123 Main Street.
+
+Agent: Thank you. I have updated the address for pick-up. Is there anything else I can assist you with?
+
+Customer: Yes, I have been waiting for my camera for a week now, and it's still not here. Can you tell me when I can expect it?
+
+Agent: I am sorry for the delay. Let me check the status of your order. Can you please hold for a moment while I check?
+
+Customer: Okay.
+
+(Agent puts the call on hold for a few minutes)
+
+Agent: Thank you for holding. I have checked the status of your order, and it seems that there was a delay in shipping due to some unforeseen circumstances. However, I can assure you that your order has been shipped, and you will receive it within the next two business days.
+
+Customer: Two more days? That's unacceptable. I need the camera urgently, and I have been waiting for a week already.
+
+Agent: I understand your frustration, and I apologize for the inconvenience caused. Is there anything else I can do to assist you?
+
+Customer: Can you expedite the shipping? I need the camera tomorrow.
+
+Agent: I am sorry, but we cannot expedite the shipping at this point. However, I can offer you a refund for the shipping charges as a gesture of goodwill.
+
+Customer: That's not enough. I need the camera tomorrow. Can you transfer me to a more experienced agent who can help me?
+
+Agent: I understand your concern, but I assure you that I am fully capable of handling your issue. However, if you insist, I can transfer you to a more experienced agent.
+
+Customer: Yes, please transfer me.
+
+Agent: Sure, please hold for a moment while I transfer your call.
+
+(Customer is put on hold for a few minutes)
+
+Senior Agent: Hello, this is Tom. I understand that you need assistance with the shipping of your DSLR camera. How may I assist you?
+
+Customer: Hi, I have been waiting for a week for my camera, and I need it urgently. The junior agent was not able to help me.
+
+Senior Agent: I am sorry to hear that. Let me check the status of your order and see what we can do to expedite the shipping.
+
+(Customer is put on hold for a few minutes)
+
+Senior Agent: Thank you for holding. I have checked the status of your order, and I can see that it's still in transit. However, I can arrange for a local pickup of your camera from our warehouse if that works for you.
+
+Customer: Yes, that would be great. Can you do that today?
+
+Senior Agent: I can arrange for the pickup today, but it will take some time to process the request. Is it okay if I call you back within the next hour to confirm the pickup details?
+
+Customer: Yes, that's fine. Thank you.
+
+Senior Agent: You're welcome. I will call you back within the next hour with the pickup details. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help.
+
+Senior Agent: You're welcome. Have a great day!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What can I do to change the address for item pick-up for my DSLR camera?"",
+      ""agent_summary_solution"": ""I have updated the address for pick-up. Your new address is 123 Main Street.""
+    },
+    {
+      ""customer_summary_question"": ""When will I receive my camera?"",
+      ""agent_summary_solution"": ""Your order has been shipped and you will receive it within the next two business days.""
+    },
+    {
+      ""customer_summary_question"": ""Can you expedite the shipping of my camera?"",
+      ""agent_summary_solution"": ""I cannot expedite the shipping, but I can offer you a refund for the shipping charges as a gesture of goodwill.""
+    },
+    {
+      ""customer_summary_question"": ""Can the senior agent expedite the shipping of my camera?"",
+      ""agent_summary_solution"": ""I have arranged for a local pickup of your camera from our warehouse today. I will call you back within the next hour with the pickup details.""
+    }
+  ]
+}"
+zero_shot_api,bafcedddb43e771f,other,product,True,0.9500000000000001,"The customer is inquiring about product warranty terms, coverage, and purchasing an extended warranty for a coffee maker they purchased.","Agent: Hello, thank you for calling BrownBox Customer Support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah. I recently purchased a coffee maker from your website. I was reading through the warranty terms and noticed that there have been some changes. I just wanted to know how these changes will impact my product.
+
+Agent: I understand your concern, and I'll be happy to help you. May I have your order number, please?
+
+Customer: Sure, it's 123456.
+
+Agent: Thank you. Let me pull up your order details. Yes, I see that you purchased our coffee maker model XYZ. The changes in the warranty terms are minor and do not affect the coverage of your product. The changes mainly include the addition of some legal language to ensure compliance with state and federal regulations.
+
+Customer: Okay, that's good to know. Can you explain the coverage of my warranty?
+
+Agent: Of course. Our coffee maker comes with a one-year limited warranty. This warranty covers any defects in materials or workmanship under normal use. If you encounter any issues with your product, you can contact us, and we will assist you in troubleshooting the problem. If the problem cannot be resolved, we will replace your product or issue a refund.
+
+Customer: That sounds great. What if I accidentally damage the product?
+
+Agent: Accidental damage is not covered under the warranty. However, we do offer an extended warranty plan that covers accidental damage. Would you be interested in purchasing the extended warranty plan?
+
+Customer: Yes, I would like to purchase the extended warranty plan. Can you tell me more about it?
+
+Agent: Sure. Our extended warranty plan covers accidental damage, including drops, spills, and cracked screens. The plan also extends the coverage of your warranty for an additional year, providing a total of two years of coverage. The cost of the plan is $XX, and you can purchase it within 30 days of your original purchase.
+
+Customer: That sounds like a good deal. How do I purchase the extended warranty plan?
+
+Agent: You can purchase the plan by logging into your account on our website and selecting the extended warranty option for your coffee maker. Alternatively, I can transfer you to our sales team, who can assist you with the purchase.
+
+Customer: Can you transfer me to the sales team, please?
+
+Agent: Sure, I'll transfer you now. Thank you for choosing BrownBox, and have a great day!
+
+Customer: Thank you, Sarah. You too. Goodbye!
+
+Agent: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""How will the changes in the warranty terms impact the coffee maker I purchased?"",
+      ""agent_summary_solution"": ""The changes in the warranty terms are minor and do not affect the coverage of your product. The changes mainly include the addition of some legal language to ensure compliance with state and federal regulations.""
+    },
+    {
+      ""customer_summary_question"": ""Can you explain the coverage of my warranty?"",
+      ""agent_summary_solution"": ""Our coffee maker comes with a one-year limited warranty. This warranty covers any defects in materials or workmanship under normal use. If you encounter any issues with your product, you can contact us, and we will assist you in troubleshooting the problem. If the problem cannot be resolved, we will replace your product or issue a refund.""
+    },
+    {
+      ""customer_summary_question"": ""What if I accidentally damage the product?"",
+      ""agent_summary_solution"": ""Accidental damage is not covered under the warranty. However, we do offer an extended warranty plan that covers accidental damage. The plan covers accidental damage, including drops, spills, and cracked screens. The plan also extends the coverage of your warranty for an additional year, providing a total of two years of coverage. The cost of the plan is $XX, and you can purchase it within 30 days of your original purchase.""
+    }
+  ]
+}"
+zero_shot_api,da42a0d3f4476ac1,account,shipping,True,0.9500000000000001,"The customer's primary objective is updating the delivery address for an item currently in transit, which falls under shipping. The sentiment is positive as the issue was successfully resolved by the agent.","Agent: Thank you for calling BrownBox Customer Support. My name is Emily. How may I assist you today?
+
+Customer: Hi Emily. I recently purchased a wristwatch from your website, and I need to add a new delivery address to my account. Can you guide me through the process?
+
+Agent: Of course! I'd be happy to help you with that. May I know your account email address, please?
+
+Customer: Sure, my email address is johndoe@gmail.com.
+
+Agent: Thank you for providing the details. Let me check that for you. Please bear with me for a moment.
+
+[Agent puts the customer on hold to check the account details]
+
+Agent: Thank you for your patience. I can see that you have an existing delivery address on your account. Would you like to add a new one or replace the existing one?
+
+Customer: I want to add a new delivery address.
+
+Agent: Okay, here's how you can add a new delivery address to your account. First, log in to your account on our website. Then, navigate to the 'My Account' section and click on 'Address Book.' Next, click on the 'Add New Address' button and fill in the required details, such as your name, address, and contact information. Once you've entered all the necessary information, click on the 'Save' button to add the new address to your account.
+
+Customer: That sounds easy enough. Thank you for the instructions, Emily. I'll try it out.
+
+Agent: You're welcome! Is there anything else I can assist you with?
+
+Customer: Actually, I have one more question. Can I change the delivery address for my wristwatch order to the new address I just added?
+
+Agent: Yes, you can certainly change the delivery address for your wristwatch order. Let me check the status of your order and guide you through the process. May I know your order number, please?
+
+Customer: Sure, my order number is BB789012.
+
+Agent: Thank you for providing the details. Let me check that for you. Please bear with me for a moment.
+
+[Agent puts the customer on hold to check the order details]
+
+Agent: Thank you for your patience. I can see that your order is currently in transit and is scheduled to be delivered to your existing address. However, I can still change the delivery address for you. Please note that if the order has already been shipped, we may not be able to change the delivery address.
+
+Customer: Okay, I understand. Can you change the delivery address for me, please?
+
+Agent: Sure, I can certainly help you with that. Let me update the delivery address for your order. Please bear with me for a moment.
+
+[Agent puts the customer on hold to update the delivery address]
+
+Agent: Thank you for your patience. I have updated the delivery address for your wristwatch order to the new address you added to your account. You should receive your order at the new address within the next 3-5 business days.
+
+Customer: That's great! Thank you so much for your help, Emily.
+
+Agent: You're welcome, John. Is there anything else I can assist you with?
+
+Customer: No, that's all for now. Thank you again.
+
+Agent: You're welcome, John. If you have any further questions or concerns, don't hesitate to reach out. Thank you for choosing BrownBox, and have a great day!
+
+Customer: Thank you. You too. Goodbye!
+
+Agent: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""How can I add a new delivery address to my account?"",
+      ""agent_summary_solution"": ""To add a new delivery address to your account, log in to your account on our website, navigate to the 'My Account' section and click on 'Address Book.' Next, click on the 'Add New Address' button and fill in the required details, such as your name, address, and contact information. Once you've entered all the necessary information, click on the 'Save' button to add the new address to your account.""
+    },
+    {
+      ""customer_summary_question"": ""Can I change the delivery address for my wristwatch order to the new address I just added?"",
+      ""agent_summary_solution"": ""Yes, you can change the delivery address for your wristwatch order. I have updated the delivery address for your order to the new address you added to your account. You should receive your order at the new address within the next 3-5 business days.""
+    }
+  ]
+}"
+zero_shot_api,108c6df87673e346,other,product,True,0.9500000000000001,"The customer is dealing with a defective external hard disk that stopped working and needs a warranty replacement, which falls under product quality and defects, though the tone starts frustrated and ends amicably.","Agent: Thank you for calling BrownBox Customer Support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah, I am calling regarding my external hard disk. I purchased it from BrownBox a few months ago, and I can't seem to find the warranty card. Now it's not working, and I need to claim the warranty. Can you help me with that?
+
+Agent: I'm sorry to hear that you're facing trouble with your external hard disk. I can understand how frustrating it can be. Don't worry; I will assist you in claiming the warranty. May I have your order number and the product details, please?
+
+Customer: Sure. My order number is #BB789012, and the product is a Seagate Backup Plus Slim 2TB External Hard Drive.
+
+Agent: Thank you for providing the details. As you have lost the warranty card, we will need to check if your product is still under warranty. Please bear with me for a moment while I check the details.
+
+[Agent puts the customer on hold briefly to check the warranty status]
+
+Agent: I have checked the warranty status of your product, and I'm glad to inform you that it's still under warranty. You can claim the warranty without the warranty card. However, we will need some additional information to process your claim. Can you please provide me with the purchase date and the serial number of your product?
+
+Customer: The purchase date was 1st January 2021, and the serial number is ABC123456.
+
+Agent: Thank you for providing the details. I have checked the warranty terms and conditions, and you are eligible for a replacement. You will need to ship the defective product back to us, and we will send you a replacement once we receive it. We will also cover the shipping charges. Do you want me to initiate the return process for you?
+
+Customer: Yes, please. How long will it take to get the replacement?
+
+Agent: Once we receive the defective product, it usually takes 7 to 10 business days to process the replacement. However, it may take longer due to the current pandemic situation. I will send you an email with the return instructions and the shipping label. Please print and attach the label to the package. Is there anything else I can assist you with?
+
+Customer: No, that's all for now. Thank you for your help, Sarah.
+
+Agent: You're welcome! I'm glad I could assist you. If you have any further questions or need assistance in the future, feel free to reach out. Have a great day!
+
+Customer: You too, Sarah. Goodbye!
+
+Agent: Goodbye, and take care!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What can I do to claim the warranty for my Seagate Backup Plus Slim 2TB External Hard Drive that I purchased from BrownBox and is still under warranty but I can't find the warranty card?"",
+      ""agent_summary_solution"": ""I have checked the warranty status of your product and confirmed that it's still under warranty. You are eligible for a replacement. I will initiate the return process for you. Once we receive the defective product, it usually takes 7 to 10 business days to process the replacement, but it may take longer due to the current pandemic situation. I will send you an email with the return instructions and the shipping label. Please print and attach the label to the package. You will need to ship the defective product back to us, and we will send you a replacement once we receive it. We will cover the shipping charges.""
+    },
+    {
+      ""customer_summary_question"": ""How long will it take to get the replacement?"",
+      ""agent_summary_solution"": ""Once we receive the defective product, it usually takes 7 to 10 business days to process the replacement, but it may take longer due to the current pandemic situation.""
+    }
+  ]
+}"
+zero_shot_api,019f0b8a4d7d7f47,other,returns,True,0.9500000000000001,"The customer is requesting a return and refund for their order due to a poor experience with the delivery executive, which eventually gets resolved positively.","Agent: Thank you for calling BrownBox Customer Support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah. I recently ordered a Ceiling Fan from your website, and it was delivered yesterday. But I am extremely disappointed with the courier executive's behavior. He was extremely rude and unprofessional. I want to return the product and get a refund.
+
+Agent: I'm sorry to hear that, and I apologize for the inconvenience caused. May I know your order number, please?
+
+Customer: Sure, it's BB987654.
+
+Agent: Thank you for providing the details. May I know the reason for the return?
+
+Customer: As I mentioned, I was not satisfied with the behavior of the courier executive. He was rude and unprofessional.
+
+Agent: I understand your concern. We take such matters very seriously. May I put you on hold for a moment while I check the details and find a solution for you?
+
+Customer: Sure, please go ahead.
+
+[Agent puts the customer on hold and checks the details]
+
+Agent: Thank you for waiting. I apologize for the inconvenience caused by the courier executive. We will take appropriate action against him. As for your return request, we will be happy to initiate the process for you. To do that, I need to transfer you to our Returns and Refunds team. Please stay on the line while I transfer your call.
+
+[Agent transfers the call to the Returns and Refunds team]
+
+Returns and Refunds team: Thank you for calling BrownBox Returns and Refunds. My name is Mike. How may I assist you today?
+
+Customer: Hi, Mike. I recently ordered a Ceiling Fan from your website, and it was delivered yesterday. But I am extremely disappointed with the courier executive's behavior. He was extremely rude and unprofessional. I want to return the product and get a refund.
+
+Returns and Refunds team: I'm sorry to hear that. May I know your order number, please?
+
+Customer: Sure, it's BB987654.
+
+Returns and Refunds team: Thank you for providing the details. We apologize for the inconvenience caused by the courier executive. We will take appropriate action against him. As for your return request, we will be happy to initiate the process for you. Please bear with me for a moment while I check the details.
+
+[Returns and Refunds team puts the customer on hold to check the details]
+
+Returns and Refunds team: Thank you for your patience. We have initiated the return process for you. We will send you a return label, and once we receive the returned item, we will initiate the refund process.
+
+Customer: Okay, that sounds good. Do I need to pay for the return shipping?
+
+Returns and Refunds team: No, you don't have to pay for the return shipping. We will cover the shipping cost for you.
+
+Customer: Okay, that's great. Thank you for your help, Mike.
+
+Returns and Refunds team: You're welcome! Is there anything else I can assist you with today?
+
+Customer: No, that's all for now.
+
+Returns and Refunds team: Alright. Thank you for choosing BrownBox, and have a great day!
+
+Customer: You too. Goodbye!
+
+Returns and Refunds team: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the issue I want to return a Ceiling Fan due to the courier executive's rude and unprofessional behavior?"",
+      ""agent_summary_solution"": ""The agent apologized for the inconvenience and assured appropriate action against the courier executive. The agent transferred the call to the Returns and Refunds team for further assistance.""
+    },
+    {
+      ""customer_summary_question"": ""What is my order number?"",
+      ""agent_summary_solution"": ""The order number provided is BB987654.""
+    },
+    {
+      ""customer_summary_question"": ""What is the solution provided by the Returns and Refunds team?"",
+      ""agent_summary_solution"": ""The Returns and Refunds team initiated the return process, will send a return label, and initiate the refund process once the returned item is received. The return shipping cost will be covered by BrownBox.""
+    }
+  ]
+}"
+zero_shot_api,897da214fa977db7,other,product,True,0.9500000000000001,"The customer's primary inquiry started with wanting to purchase a product that was out of stock, leading to finding an alternative product to buy.","Agent: Thank you for calling BrownBox Customer Support. My name is Alex. How may I assist you today?
+
+Customer: Hi, Alex. I'm interested in purchasing an External Hard Disk from your website, but it's showing as 'Out of Stock' or 'Temporarily Unavailable.' Can you help me with that?
+
+Agent: Sure, I'd be happy to help. May I know which External Hard Disk you are interested in?
+
+Customer: I'm interested in the Seagate Expansion 2TB Portable External Hard Drive.
+
+Agent: I see. Unfortunately, the Seagate Expansion 2TB Portable External Hard Drive is currently out of stock on our website. However, we do have other similar options available. Would you like me to suggest some alternatives?
+
+Customer: Yes, please.
+
+Agent: Sure. We have the Western Digital My Passport 2TB Portable External Hard Drive and the Toshiba Canvio Advance 2TB Portable External Hard Drive available. These are both excellent options and are similar to the Seagate Expansion 2TB Portable External Hard Drive.
+
+Customer: Alright, I'll go with the Western Digital My Passport 2TB Portable External Hard Drive. Is it available?
+
+Agent: Let me check that for you. Please bear with me for a moment while I check the availability.
+
+[Agent puts the customer on hold to check the availability]
+
+Agent: Thank you for waiting. I see that the Western Digital My Passport 2TB Portable External Hard Drive is currently in stock and available for purchase. You can go ahead and place your order.
+
+Customer: Great! Can I get it delivered by this weekend?
+
+Agent: I'm sorry, but we cannot guarantee delivery by this weekend as it depends on the shipping method you choose and the delivery location. However, we do offer expedited shipping options that may be able to deliver it by the weekend. Would you like me to check the available options for you?
+
+Customer: Yes, please.
+
+Agent: Sure. We have the Express Shipping option that guarantees delivery within two business days. However, it comes with an additional shipping fee. Would you like to opt for it?
+
+Customer: No, that's okay. I'll go with the standard shipping option.
+
+Agent: Alright. Your order will be processed and shipped within 24 hours. You will receive a confirmation email with the tracking details once it's shipped. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now. Thank you for your help, Alex.
+
+Agent: You're welcome! Thank you for choosing BrownBox, and have a great day!
+
+Customer: You too. Goodbye!
+
+Agent: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""I'm interested in purchasing an External Hard Disk from your website, but it's showing as 'Out of Stock' or 'Temporarily Unavailable.' Can you help me with that?"",
+      ""agent_summary_solution"": ""The Seagate Expansion 2TB Portable External Hard Drive is currently out of stock on our website. However, we have the Western Digital My Passport 2TB Portable External Hard Drive and the Toshiba Canvio Advance 2TB Portable External Hard Drive available. The Western Digital My Passport 2TB Portable External Hard Drive is in stock and available for purchase. Standard shipping option will be used, and the order will be processed and shipped within 24 hours. The customer will receive a confirmation email with the tracking details once it's shipped.""
+    },
+    {
+      ""customer_summary_question"": ""Is the Western Digital My Passport 2TB Portable External Hard Drive available?"",
+      ""agent_summary_solution"": ""The Western Digital My Passport 2TB Portable External Hard Drive is in stock and available for purchase.""
+    },
+    {
+      ""customer_summary_question"": ""Can I get it delivered by this weekend?"",
+      ""agent_summary_solution"": ""We cannot guarantee delivery by this weekend as it depends on the shipping method you choose and the delivery location. However, we do offer expedited shipping options that may be able to deliver it by the weekend.""
+    },
+    {
+      ""customer_summary_question"": ""Can I get the Express Shipping option?"",
+      ""agent_summary_solution"": ""We have the Express Shipping option that guarantees delivery within two business days. However, it comes with an additional shipping fee.""
+    }
+  ]
+}"
+zero_shot_api,9e89ebc75d7ff04e,shipping,product,True,0.9500000000000001,"The customer is frustrated that the desired wristwatch is out of stock online and at all locations, leading to a product catalog and availability issue.","Agent: Thank you for calling BrownBox customer support. My name is Tom. How can I assist you today?
+
+Customer: Hi Tom, I'm trying to order a television, air-conditioner, refrigerator, washing machine, furniture, microwave, treadmill, and a wristwatch. But, I'm unable to order the wristwatch at my location. Can you help me with that?
+
+Agent: I'm sorry to hear that, sir. Let me check that for you. Could you please provide me with the product details and your location?
+
+Customer: I'm looking for a Seiko wristwatch, and my location is 1234 Main Street, Anytown, USA.
+
+Agent: Thank you for providing the details, sir. Let me check the availability of the product at your location. I'm sorry to inform you that the Seiko wristwatch is currently not available at your location.
+
+Customer: What do you mean it's not available? I can see it on your website.
+
+Agent: I apologize for the confusion, sir. I meant that we don't have it in stock at your location, and it's currently out of stock online as well.
+
+Customer: This is ridiculous! Why do you even have it on your website if it's not available?
+
+Agent: I understand your frustration, sir. We try to keep our website as up-to-date as possible, but sometimes, due to high demand, the product may go out of stock quickly. I'm sorry for the inconvenience this has caused you.
+
+Customer: So, what can you do about it?
+
+Agent: I can check if the product is available at any of our other locations and have it shipped to your location. Alternatively, I can also check if we have a similar product that meets your requirements.
+
+Customer: Okay, that sounds good. Can you check if there's any other location that has the Seiko wristwatch in stock?
+
+Agent: Sure, let me check that for you. (puts the customer on hold for a few minutes) I'm sorry, sir, it looks like the Seiko wristwatch is out of stock at all our locations.
+
+Customer: This is ridiculous! I need that watch urgently. Can't you do anything?
+
+Agent: I'm sorry, sir, but we don't have the product in stock at the moment. However, I can suggest some other options that might meet your requirements.
+
+Customer: Fine, go ahead.
+
+Agent: We have a wide range of other wristwatches available on our website that might interest you. I can also check if we have any other product that meets your requirements.
+
+Customer: Okay, go ahead and check.
+
+Agent: (puts the customer on hold for a few minutes) I'm sorry, sir, but we don't have any other product that meets your requirements. However, we have a wide range of other products that might interest you.
+
+Customer: This is unacceptable! I need that watch urgently. Can't you do anything else?
+
+Agent: I'm sorry, sir, but I have exhausted all my options. I understand that this is frustrating for you, and I apologize for any inconvenience this has caused you.
+
+Customer: This is terrible customer service. I demand to speak to your supervisor.
+
+Agent: I understand your frustration, sir. Let me transfer you to my supervisor, who will be able to assist you better. (transfers the call to the supervisor)
+
+Supervisor: Hi, this is Alex, the supervisor. I understand that you're having trouble finding the Seiko wristwatch at your location. How can I assist you?
+
+Customer: Your agent was unable to help me. I demand that you find a way to get me that watch urgently.
+
+Supervisor: I'm sorry to hear that, sir. Let me check if there's anything we can do to get you the watch urgently. (puts the customer on hold for a few minutes) I'm sorry, sir, but we don't have any other option at the moment. However, we can offer you a discount on any other product that you purchase from us.
+
+Customer: Fine, I'll take the discount. But, this is terrible customer service.
+
+Supervisor: I understand your frustration, sir, and I apologize for any inconvenience this has caused you. We value your business and hope to serve you better in the future.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""Can you help me order a Seiko wristwatch?"",
+      ""agent_summary_solution"": ""The Seiko wristwatch is currently not available at the customer's location or online, and the agent was unable to find it in stock at any other location. The supervisor also confirmed the unavailability of the product, but offered a discount on any other product purchased from them.""
+    }
+  ]
+}"
+few_shot_api,410f242aebdff508,returns,shipping,True,0.9500000000000001,"The customer's primary issue revolves around a delivery delay for their DSLR camera and discussing shipping transit times, tracking, and expedited delivery.","Agent: Hello, thank you for contacting BrownBox Customer Support. My name is Jane. How may I assist you today?
+
+Customer: Hi, I need to change the address for item pick-up for my DSLR camera. I have been trying to do it online, but the website is not working.
+
+Agent: I am sorry to hear that. I can assist you with that. May I know your order number and the new address for pick-up?
+
+Customer: My order number is B12345 and the new address is 123 Main Street.
+
+Agent: Thank you. I have updated the address for pick-up. Is there anything else I can assist you with?
+
+Customer: Yes, I have been waiting for my camera for a week now, and it's still not here. Can you tell me when I can expect it?
+
+Agent: I am sorry for the delay. Let me check the status of your order. Can you please hold for a moment while I check?
+
+Customer: Okay.
+
+(Agent puts the call on hold for a few minutes)
+
+Agent: Thank you for holding. I have checked the status of your order, and it seems that there was a delay in shipping due to some unforeseen circumstances. However, I can assure you that your order has been shipped, and you will receive it within the next two business days.
+
+Customer: Two more days? That's unacceptable. I need the camera urgently, and I have been waiting for a week already.
+
+Agent: I understand your frustration, and I apologize for the inconvenience caused. Is there anything else I can do to assist you?
+
+Customer: Can you expedite the shipping? I need the camera tomorrow.
+
+Agent: I am sorry, but we cannot expedite the shipping at this point. However, I can offer you a refund for the shipping charges as a gesture of goodwill.
+
+Customer: That's not enough. I need the camera tomorrow. Can you transfer me to a more experienced agent who can help me?
+
+Agent: I understand your concern, but I assure you that I am fully capable of handling your issue. However, if you insist, I can transfer you to a more experienced agent.
+
+Customer: Yes, please transfer me.
+
+Agent: Sure, please hold for a moment while I transfer your call.
+
+(Customer is put on hold for a few minutes)
+
+Senior Agent: Hello, this is Tom. I understand that you need assistance with the shipping of your DSLR camera. How may I assist you?
+
+Customer: Hi, I have been waiting for a week for my camera, and I need it urgently. The junior agent was not able to help me.
+
+Senior Agent: I am sorry to hear that. Let me check the status of your order and see what we can do to expedite the shipping.
+
+(Customer is put on hold for a few minutes)
+
+Senior Agent: Thank you for holding. I have checked the status of your order, and I can see that it's still in transit. However, I can arrange for a local pickup of your camera from our warehouse if that works for you.
+
+Customer: Yes, that would be great. Can you do that today?
+
+Senior Agent: I can arrange for the pickup today, but it will take some time to process the request. Is it okay if I call you back within the next hour to confirm the pickup details?
+
+Customer: Yes, that's fine. Thank you.
+
+Senior Agent: You're welcome. I will call you back within the next hour with the pickup details. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help.
+
+Senior Agent: You're welcome. Have a great day!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What can I do to change the address for item pick-up for my DSLR camera?"",
+      ""agent_summary_solution"": ""I have updated the address for pick-up. Your new address is 123 Main Street.""
+    },
+    {
+      ""customer_summary_question"": ""When will I receive my camera?"",
+      ""agent_summary_solution"": ""Your order has been shipped and you will receive it within the next two business days.""
+    },
+    {
+      ""customer_summary_question"": ""Can you expedite the shipping of my camera?"",
+      ""agent_summary_solution"": ""I cannot expedite the shipping, but I can offer you a refund for the shipping charges as a gesture of goodwill.""
+    },
+    {
+      ""customer_summary_question"": ""Can the senior agent expedite the shipping of my camera?"",
+      ""agent_summary_solution"": ""I have arranged for a local pickup of your camera from our warehouse today. I will call you back within the next hour with the pickup details.""
+    }
+  ]
+}"
+few_shot_api,da42a0d3f4476ac1,account,shipping,True,0.9500000000000001,"The customer is asking about updating a delivery address for an in-transit order, which falls under shipping.","Agent: Thank you for calling BrownBox Customer Support. My name is Emily. How may I assist you today?
+
+Customer: Hi Emily. I recently purchased a wristwatch from your website, and I need to add a new delivery address to my account. Can you guide me through the process?
+
+Agent: Of course! I'd be happy to help you with that. May I know your account email address, please?
+
+Customer: Sure, my email address is johndoe@gmail.com.
+
+Agent: Thank you for providing the details. Let me check that for you. Please bear with me for a moment.
+
+[Agent puts the customer on hold to check the account details]
+
+Agent: Thank you for your patience. I can see that you have an existing delivery address on your account. Would you like to add a new one or replace the existing one?
+
+Customer: I want to add a new delivery address.
+
+Agent: Okay, here's how you can add a new delivery address to your account. First, log in to your account on our website. Then, navigate to the 'My Account' section and click on 'Address Book.' Next, click on the 'Add New Address' button and fill in the required details, such as your name, address, and contact information. Once you've entered all the necessary information, click on the 'Save' button to add the new address to your account.
+
+Customer: That sounds easy enough. Thank you for the instructions, Emily. I'll try it out.
+
+Agent: You're welcome! Is there anything else I can assist you with?
+
+Customer: Actually, I have one more question. Can I change the delivery address for my wristwatch order to the new address I just added?
+
+Agent: Yes, you can certainly change the delivery address for your wristwatch order. Let me check the status of your order and guide you through the process. May I know your order number, please?
+
+Customer: Sure, my order number is BB789012.
+
+Agent: Thank you for providing the details. Let me check that for you. Please bear with me for a moment.
+
+[Agent puts the customer on hold to check the order details]
+
+Agent: Thank you for your patience. I can see that your order is currently in transit and is scheduled to be delivered to your existing address. However, I can still change the delivery address for you. Please note that if the order has already been shipped, we may not be able to change the delivery address.
+
+Customer: Okay, I understand. Can you change the delivery address for me, please?
+
+Agent: Sure, I can certainly help you with that. Let me update the delivery address for your order. Please bear with me for a moment.
+
+[Agent puts the customer on hold to update the delivery address]
+
+Agent: Thank you for your patience. I have updated the delivery address for your wristwatch order to the new address you added to your account. You should receive your order at the new address within the next 3-5 business days.
+
+Customer: That's great! Thank you so much for your help, Emily.
+
+Agent: You're welcome, John. Is there anything else I can assist you with?
+
+Customer: No, that's all for now. Thank you again.
+
+Agent: You're welcome, John. If you have any further questions or concerns, don't hesitate to reach out. Thank you for choosing BrownBox, and have a great day!
+
+Customer: Thank you. You too. Goodbye!
+
+Agent: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""How can I add a new delivery address to my account?"",
+      ""agent_summary_solution"": ""To add a new delivery address to your account, log in to your account on our website, navigate to the 'My Account' section and click on 'Address Book.' Next, click on the 'Add New Address' button and fill in the required details, such as your name, address, and contact information. Once you've entered all the necessary information, click on the 'Save' button to add the new address to your account.""
+    },
+    {
+      ""customer_summary_question"": ""Can I change the delivery address for my wristwatch order to the new address I just added?"",
+      ""agent_summary_solution"": ""Yes, you can change the delivery address for your wristwatch order. I have updated the delivery address for your order to the new address you added to your account. You should receive your order at the new address within the next 3-5 business days.""
+    }
+  ]
+}"
+few_shot_api,019f0b8a4d7d7f47,other,returns,True,0.9500000000000001,"The customer is requesting a return and refund due to poor courier behavior, and the call is handled by the Returns and Refunds team to initiate the return process.","Agent: Thank you for calling BrownBox Customer Support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah. I recently ordered a Ceiling Fan from your website, and it was delivered yesterday. But I am extremely disappointed with the courier executive's behavior. He was extremely rude and unprofessional. I want to return the product and get a refund.
+
+Agent: I'm sorry to hear that, and I apologize for the inconvenience caused. May I know your order number, please?
+
+Customer: Sure, it's BB987654.
+
+Agent: Thank you for providing the details. May I know the reason for the return?
+
+Customer: As I mentioned, I was not satisfied with the behavior of the courier executive. He was rude and unprofessional.
+
+Agent: I understand your concern. We take such matters very seriously. May I put you on hold for a moment while I check the details and find a solution for you?
+
+Customer: Sure, please go ahead.
+
+[Agent puts the customer on hold and checks the details]
+
+Agent: Thank you for waiting. I apologize for the inconvenience caused by the courier executive. We will take appropriate action against him. As for your return request, we will be happy to initiate the process for you. To do that, I need to transfer you to our Returns and Refunds team. Please stay on the line while I transfer your call.
+
+[Agent transfers the call to the Returns and Refunds team]
+
+Returns and Refunds team: Thank you for calling BrownBox Returns and Refunds. My name is Mike. How may I assist you today?
+
+Customer: Hi, Mike. I recently ordered a Ceiling Fan from your website, and it was delivered yesterday. But I am extremely disappointed with the courier executive's behavior. He was extremely rude and unprofessional. I want to return the product and get a refund.
+
+Returns and Refunds team: I'm sorry to hear that. May I know your order number, please?
+
+Customer: Sure, it's BB987654.
+
+Returns and Refunds team: Thank you for providing the details. We apologize for the inconvenience caused by the courier executive. We will take appropriate action against him. As for your return request, we will be happy to initiate the process for you. Please bear with me for a moment while I check the details.
+
+[Returns and Refunds team puts the customer on hold to check the details]
+
+Returns and Refunds team: Thank you for your patience. We have initiated the return process for you. We will send you a return label, and once we receive the returned item, we will initiate the refund process.
+
+Customer: Okay, that sounds good. Do I need to pay for the return shipping?
+
+Returns and Refunds team: No, you don't have to pay for the return shipping. We will cover the shipping cost for you.
+
+Customer: Okay, that's great. Thank you for your help, Mike.
+
+Returns and Refunds team: You're welcome! Is there anything else I can assist you with today?
+
+Customer: No, that's all for now.
+
+Returns and Refunds team: Alright. Thank you for choosing BrownBox, and have a great day!
+
+Customer: You too. Goodbye!
+
+Returns and Refunds team: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the issue I want to return a Ceiling Fan due to the courier executive's rude and unprofessional behavior?"",
+      ""agent_summary_solution"": ""The agent apologized for the inconvenience and assured appropriate action against the courier executive. The agent transferred the call to the Returns and Refunds team for further assistance.""
+    },
+    {
+      ""customer_summary_question"": ""What is my order number?"",
+      ""agent_summary_solution"": ""The order number provided is BB987654.""
+    },
+    {
+      ""customer_summary_question"": ""What is the solution provided by the Returns and Refunds team?"",
+      ""agent_summary_solution"": ""The Returns and Refunds team initiated the return process, will send a return label, and initiate the refund process once the returned item is received. The return shipping cost will be covered by BrownBox.""
+    }
+  ]
+}"
+few_shot_api,3ad39b378022e91c,returns,shipping,True,0.9500000000000001,"The customer is contacting support to change the delivery address for an order currently in transit, which falls squarely under shipping issues.","Customer: Hi, I need to change the address for the pickup of my ceiling fan order.
+
+Agent: Hello, thank you for contacting BrownBox customer support. I'm sorry to hear that you need to change the pickup address for your ceiling fan order. May I have your order number, please?
+
+Customer: Yes, my order number is 123456.
+
+Agent: Thank you for providing that information. I can see that your order is currently in transit to the original pickup address. However, I can help you change the pickup address for your next order. Can you please provide me with the new address you would like to use?
+
+Customer: I need to change the address for this order. It's urgent, and I can't wait for the next order.
+
+Agent: I understand your situation, and I apologize for any inconvenience this may have caused you. Let me see what I can do to help you. Can you please hold for a moment while I check with our shipping department?
+
+Customer: Okay, I'll hold.
+
+(Agent puts the customer on hold for a few minutes.)
+
+Agent: Thank you for holding. I have spoken with our shipping department, and unfortunately, we are unable to change the pickup address for your current order, as it's already in transit. However, I can help you file a request to redirect the shipment to a new address. Please note that this may result in additional fees and may delay the delivery of your order.
+
+Customer: I can't believe this is happening. I need the ceiling fan urgently, and I can't wait for any delays or additional fees.
+
+Agent: I understand your frustration, and I'm sorry for any inconvenience this may have caused you. Let me see if there are any other options available to help you. Can you please hold for a moment while I check with our logistics team?
+
+Customer: Okay, but please hurry.
+
+(Agent puts the customer on hold for a few minutes.)
+
+Agent: Thank you for holding. I have spoken with our logistics team, and they have informed me that they can attempt to contact the delivery driver to see if they can make a stop at the new address. However, please note that this is not a guaranteed solution, and there may be additional fees involved.
+
+Customer: I don't care about the fees. I just need the ceiling fan delivered to the new address.
+
+Agent: Understood. Let me go ahead and submit the request to our logistics team to contact the delivery driver and attempt to make the change for you. Can you please provide me with the new address and your contact information, in case the driver needs to reach you?
+
+Customer: Yes, the new address is 123 Main Street, and my phone number is 555-1234.
+
+Agent: Thank you for providing that information. I have submitted the request to our logistics team, and they will attempt to contact the driver to make the change for you. Please note that it may take some time for them to get back to us, but we will keep you updated via email or phone.
+
+Customer: Okay, thank you. I hope this works.
+
+Agent: I understand your concern, and I will do my best to help you. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now.
+
+Agent: Alright, please don't hesitate to contact us if you have any further questions or concerns. Thank you for choosing BrownBox, and have a great day.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What do I need to do to change the pickup address for my ceiling fan order?"",
+      ""agent_summary_solution"": ""Although we can't change the pickup address for your current order, I can help you file a request to redirect the shipment to a new address for additional fees, or attempt to contact the delivery driver to make a stop at the new address, also for additional fees.""
+    },
+    {
+      ""customer_summary_question"": ""Can the delivery driver be contacted to make a stop at the new address?"",
+      ""agent_summary_solution"": ""I can submit a request to our logistics team to contact the delivery driver and attempt to make the change for you. Please note that it may take some time for them to get back to us, but we will keep you updated via email or phone.""
+    }
+  ]
+}"
+few_shot_api,9e89ebc75d7ff04e,shipping,product,True,0.9500000000000001,"The customer is complaining that the desired wristwatch is out of stock and unavailable for purchase, which relates to product catalog availability.","Agent: Thank you for calling BrownBox customer support. My name is Tom. How can I assist you today?
+
+Customer: Hi Tom, I'm trying to order a television, air-conditioner, refrigerator, washing machine, furniture, microwave, treadmill, and a wristwatch. But, I'm unable to order the wristwatch at my location. Can you help me with that?
+
+Agent: I'm sorry to hear that, sir. Let me check that for you. Could you please provide me with the product details and your location?
+
+Customer: I'm looking for a Seiko wristwatch, and my location is 1234 Main Street, Anytown, USA.
+
+Agent: Thank you for providing the details, sir. Let me check the availability of the product at your location. I'm sorry to inform you that the Seiko wristwatch is currently not available at your location.
+
+Customer: What do you mean it's not available? I can see it on your website.
+
+Agent: I apologize for the confusion, sir. I meant that we don't have it in stock at your location, and it's currently out of stock online as well.
+
+Customer: This is ridiculous! Why do you even have it on your website if it's not available?
+
+Agent: I understand your frustration, sir. We try to keep our website as up-to-date as possible, but sometimes, due to high demand, the product may go out of stock quickly. I'm sorry for the inconvenience this has caused you.
+
+Customer: So, what can you do about it?
+
+Agent: I can check if the product is available at any of our other locations and have it shipped to your location. Alternatively, I can also check if we have a similar product that meets your requirements.
+
+Customer: Okay, that sounds good. Can you check if there's any other location that has the Seiko wristwatch in stock?
+
+Agent: Sure, let me check that for you. (puts the customer on hold for a few minutes) I'm sorry, sir, it looks like the Seiko wristwatch is out of stock at all our locations.
+
+Customer: This is ridiculous! I need that watch urgently. Can't you do anything?
+
+Agent: I'm sorry, sir, but we don't have the product in stock at the moment. However, I can suggest some other options that might meet your requirements.
+
+Customer: Fine, go ahead.
+
+Agent: We have a wide range of other wristwatches available on our website that might interest you. I can also check if we have any other product that meets your requirements.
+
+Customer: Okay, go ahead and check.
+
+Agent: (puts the customer on hold for a few minutes) I'm sorry, sir, but we don't have any other product that meets your requirements. However, we have a wide range of other products that might interest you.
+
+Customer: This is unacceptable! I need that watch urgently. Can't you do anything else?
+
+Agent: I'm sorry, sir, but I have exhausted all my options. I understand that this is frustrating for you, and I apologize for any inconvenience this has caused you.
+
+Customer: This is terrible customer service. I demand to speak to your supervisor.
+
+Agent: I understand your frustration, sir. Let me transfer you to my supervisor, who will be able to assist you better. (transfers the call to the supervisor)
+
+Supervisor: Hi, this is Alex, the supervisor. I understand that you're having trouble finding the Seiko wristwatch at your location. How can I assist you?
+
+Customer: Your agent was unable to help me. I demand that you find a way to get me that watch urgently.
+
+Supervisor: I'm sorry to hear that, sir. Let me check if there's anything we can do to get you the watch urgently. (puts the customer on hold for a few minutes) I'm sorry, sir, but we don't have any other option at the moment. However, we can offer you a discount on any other product that you purchase from us.
+
+Customer: Fine, I'll take the discount. But, this is terrible customer service.
+
+Supervisor: I understand your frustration, sir, and I apologize for any inconvenience this has caused you. We value your business and hope to serve you better in the future.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""Can you help me order a Seiko wristwatch?"",
+      ""agent_summary_solution"": ""The Seiko wristwatch is currently not available at the customer's location or online, and the agent was unable to find it in stock at any other location. The supervisor also confirmed the unavailability of the product, but offered a discount on any other product purchased from them.""
+    }
+  ]
+}"
+few_shot_api,108c6df87673e346,other,product,True,0.9,The customer is contacting support because their external hard disk is not working and they need assistance with a product defect and warranty claim.,"Agent: Thank you for calling BrownBox Customer Support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah, I am calling regarding my external hard disk. I purchased it from BrownBox a few months ago, and I can't seem to find the warranty card. Now it's not working, and I need to claim the warranty. Can you help me with that?
+
+Agent: I'm sorry to hear that you're facing trouble with your external hard disk. I can understand how frustrating it can be. Don't worry; I will assist you in claiming the warranty. May I have your order number and the product details, please?
+
+Customer: Sure. My order number is #BB789012, and the product is a Seagate Backup Plus Slim 2TB External Hard Drive.
+
+Agent: Thank you for providing the details. As you have lost the warranty card, we will need to check if your product is still under warranty. Please bear with me for a moment while I check the details.
+
+[Agent puts the customer on hold briefly to check the warranty status]
+
+Agent: I have checked the warranty status of your product, and I'm glad to inform you that it's still under warranty. You can claim the warranty without the warranty card. However, we will need some additional information to process your claim. Can you please provide me with the purchase date and the serial number of your product?
+
+Customer: The purchase date was 1st January 2021, and the serial number is ABC123456.
+
+Agent: Thank you for providing the details. I have checked the warranty terms and conditions, and you are eligible for a replacement. You will need to ship the defective product back to us, and we will send you a replacement once we receive it. We will also cover the shipping charges. Do you want me to initiate the return process for you?
+
+Customer: Yes, please. How long will it take to get the replacement?
+
+Agent: Once we receive the defective product, it usually takes 7 to 10 business days to process the replacement. However, it may take longer due to the current pandemic situation. I will send you an email with the return instructions and the shipping label. Please print and attach the label to the package. Is there anything else I can assist you with?
+
+Customer: No, that's all for now. Thank you for your help, Sarah.
+
+Agent: You're welcome! I'm glad I could assist you. If you have any further questions or need assistance in the future, feel free to reach out. Have a great day!
+
+Customer: You too, Sarah. Goodbye!
+
+Agent: Goodbye, and take care!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What can I do to claim the warranty for my Seagate Backup Plus Slim 2TB External Hard Drive that I purchased from BrownBox and is still under warranty but I can't find the warranty card?"",
+      ""agent_summary_solution"": ""I have checked the warranty status of your product and confirmed that it's still under warranty. You are eligible for a replacement. I will initiate the return process for you. Once we receive the defective product, it usually takes 7 to 10 business days to process the replacement, but it may take longer due to the current pandemic situation. I will send you an email with the return instructions and the shipping label. Please print and attach the label to the package. You will need to ship the defective product back to us, and we will send you a replacement once we receive it. We will cover the shipping charges.""
+    },
+    {
+      ""customer_summary_question"": ""How long will it take to get the replacement?"",
+      ""agent_summary_solution"": ""Once we receive the defective product, it usually takes 7 to 10 business days to process the replacement, but it may take longer due to the current pandemic situation.""
+    }
+  ]
+}"
+few_shot_api,897da214fa977db7,other,product,True,0.9,"The customer's primary inquiry is about product availability and catalog alternatives for an out-of-stock item, concluding positively after finding an in-stock alternative.","Agent: Thank you for calling BrownBox Customer Support. My name is Alex. How may I assist you today?
+
+Customer: Hi, Alex. I'm interested in purchasing an External Hard Disk from your website, but it's showing as 'Out of Stock' or 'Temporarily Unavailable.' Can you help me with that?
+
+Agent: Sure, I'd be happy to help. May I know which External Hard Disk you are interested in?
+
+Customer: I'm interested in the Seagate Expansion 2TB Portable External Hard Drive.
+
+Agent: I see. Unfortunately, the Seagate Expansion 2TB Portable External Hard Drive is currently out of stock on our website. However, we do have other similar options available. Would you like me to suggest some alternatives?
+
+Customer: Yes, please.
+
+Agent: Sure. We have the Western Digital My Passport 2TB Portable External Hard Drive and the Toshiba Canvio Advance 2TB Portable External Hard Drive available. These are both excellent options and are similar to the Seagate Expansion 2TB Portable External Hard Drive.
+
+Customer: Alright, I'll go with the Western Digital My Passport 2TB Portable External Hard Drive. Is it available?
+
+Agent: Let me check that for you. Please bear with me for a moment while I check the availability.
+
+[Agent puts the customer on hold to check the availability]
+
+Agent: Thank you for waiting. I see that the Western Digital My Passport 2TB Portable External Hard Drive is currently in stock and available for purchase. You can go ahead and place your order.
+
+Customer: Great! Can I get it delivered by this weekend?
+
+Agent: I'm sorry, but we cannot guarantee delivery by this weekend as it depends on the shipping method you choose and the delivery location. However, we do offer expedited shipping options that may be able to deliver it by the weekend. Would you like me to check the available options for you?
+
+Customer: Yes, please.
+
+Agent: Sure. We have the Express Shipping option that guarantees delivery within two business days. However, it comes with an additional shipping fee. Would you like to opt for it?
+
+Customer: No, that's okay. I'll go with the standard shipping option.
+
+Agent: Alright. Your order will be processed and shipped within 24 hours. You will receive a confirmation email with the tracking details once it's shipped. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now. Thank you for your help, Alex.
+
+Agent: You're welcome! Thank you for choosing BrownBox, and have a great day!
+
+Customer: You too. Goodbye!
+
+Agent: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""I'm interested in purchasing an External Hard Disk from your website, but it's showing as 'Out of Stock' or 'Temporarily Unavailable.' Can you help me with that?"",
+      ""agent_summary_solution"": ""The Seagate Expansion 2TB Portable External Hard Drive is currently out of stock on our website. However, we have the Western Digital My Passport 2TB Portable External Hard Drive and the Toshiba Canvio Advance 2TB Portable External Hard Drive available. The Western Digital My Passport 2TB Portable External Hard Drive is in stock and available for purchase. Standard shipping option will be used, and the order will be processed and shipped within 24 hours. The customer will receive a confirmation email with the tracking details once it's shipped.""
+    },
+    {
+      ""customer_summary_question"": ""Is the Western Digital My Passport 2TB Portable External Hard Drive available?"",
+      ""agent_summary_solution"": ""The Western Digital My Passport 2TB Portable External Hard Drive is in stock and available for purchase.""
+    },
+    {
+      ""customer_summary_question"": ""Can I get it delivered by this weekend?"",
+      ""agent_summary_solution"": ""We cannot guarantee delivery by this weekend as it depends on the shipping method you choose and the delivery location. However, we do offer expedited shipping options that may be able to deliver it by the weekend.""
+    },
+    {
+      ""customer_summary_question"": ""Can I get the Express Shipping option?"",
+      ""agent_summary_solution"": ""We have the Express Shipping option that guarantees delivery within two business days. However, it comes with an additional shipping fee.""
+    }
+  ]
+}"
+few_shot_api,bafcedddb43e771f,other,product,True,0.85,"The customer inquires about warranty terms and coverage for a purchased coffee maker, and subsequently decides to purchase an extended warranty.","Agent: Hello, thank you for calling BrownBox Customer Support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah. I recently purchased a coffee maker from your website. I was reading through the warranty terms and noticed that there have been some changes. I just wanted to know how these changes will impact my product.
+
+Agent: I understand your concern, and I'll be happy to help you. May I have your order number, please?
+
+Customer: Sure, it's 123456.
+
+Agent: Thank you. Let me pull up your order details. Yes, I see that you purchased our coffee maker model XYZ. The changes in the warranty terms are minor and do not affect the coverage of your product. The changes mainly include the addition of some legal language to ensure compliance with state and federal regulations.
+
+Customer: Okay, that's good to know. Can you explain the coverage of my warranty?
+
+Agent: Of course. Our coffee maker comes with a one-year limited warranty. This warranty covers any defects in materials or workmanship under normal use. If you encounter any issues with your product, you can contact us, and we will assist you in troubleshooting the problem. If the problem cannot be resolved, we will replace your product or issue a refund.
+
+Customer: That sounds great. What if I accidentally damage the product?
+
+Agent: Accidental damage is not covered under the warranty. However, we do offer an extended warranty plan that covers accidental damage. Would you be interested in purchasing the extended warranty plan?
+
+Customer: Yes, I would like to purchase the extended warranty plan. Can you tell me more about it?
+
+Agent: Sure. Our extended warranty plan covers accidental damage, including drops, spills, and cracked screens. The plan also extends the coverage of your warranty for an additional year, providing a total of two years of coverage. The cost of the plan is $XX, and you can purchase it within 30 days of your original purchase.
+
+Customer: That sounds like a good deal. How do I purchase the extended warranty plan?
+
+Agent: You can purchase the plan by logging into your account on our website and selecting the extended warranty option for your coffee maker. Alternatively, I can transfer you to our sales team, who can assist you with the purchase.
+
+Customer: Can you transfer me to the sales team, please?
+
+Agent: Sure, I'll transfer you now. Thank you for choosing BrownBox, and have a great day!
+
+Customer: Thank you, Sarah. You too. Goodbye!
+
+Agent: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""How will the changes in the warranty terms impact the coffee maker I purchased?"",
+      ""agent_summary_solution"": ""The changes in the warranty terms are minor and do not affect the coverage of your product. The changes mainly include the addition of some legal language to ensure compliance with state and federal regulations.""
+    },
+    {
+      ""customer_summary_question"": ""Can you explain the coverage of my warranty?"",
+      ""agent_summary_solution"": ""Our coffee maker comes with a one-year limited warranty. This warranty covers any defects in materials or workmanship under normal use. If you encounter any issues with your product, you can contact us, and we will assist you in troubleshooting the problem. If the problem cannot be resolved, we will replace your product or issue a refund.""
+    },
+    {
+      ""customer_summary_question"": ""What if I accidentally damage the product?"",
+      ""agent_summary_solution"": ""Accidental damage is not covered under the warranty. However, we do offer an extended warranty plan that covers accidental damage. The plan covers accidental damage, including drops, spills, and cracked screens. The plan also extends the coverage of your warranty for an additional year, providing a total of two years of coverage. The cost of the plan is $XX, and you can purchase it within 30 days of your original purchase.""
+    }
+  ]
+}"
+zero_shot_api,84ec2494dd962800,account,__missing__,True,,,"Agent: Hello, thank you for contacting BrownBox customer support. My name is Emily. How may I assist you today?
+
+Customer: Hi Emily, I'm trying to reactivate my account to purchase a vacuum cleaner, but it's not working.
+
+Agent: I'm sorry to hear that. May I have your account username or email address to pull up your information?
+
+Customer: Yes, my email address is janedoe@gmail.com.
+
+Agent: Thank you, Ms. Doe. I see that your account is currently inactive. May I know the reason for deactivation?
+
+Customer: I'm not sure. I haven't used it in a while, but I need to reactivate it now.
+
+Agent: I understand. Let me check that for you. Please bear with me for a moment.
+
+(Customer is put on hold)
+
+Agent: Thank you for waiting, Ms. Doe. I've checked your account, and it seems that it was deactivated due to security reasons. We sent an email to your registered email address with instructions on how to reactivate it.
+
+Customer: I never received any email. Can you resend it to me?
+
+Agent: Of course. May I confirm your email address once again?
+
+Customer: It's janedoe@gmail.com.
+
+Agent: Thank you. I've sent the email to your address. Can you please check your inbox and let me know if you've received it?
+
+Customer: Yes, I've received it. It says I need to reset my password to reactivate my account. But I don't remember my old password.
+
+Agent: No problem. We can reset your password for you. May I have your registered phone number to verify your identity?
+
+Customer: Sure, it's 123-456-7890.
+
+Agent: Thank you. I'm going to send you a verification code to that number. Please provide me with the code once you receive it.
+
+(Customer receives the code and provides it to the agent)
+
+Agent: Thank you, Ms. Doe. I've verified your identity, and I'm going to reset your password now. Please hold on for a moment.
+
+(Customer is put on hold)
+
+Agent: Thank you for waiting, Ms. Doe. I've reset your password, and you should receive an email with the new login details shortly.
+
+Customer: Okay, I received it. I'm able to login now. Thank you for your help.
+
+Agent: You're welcome, Ms. Doe. Is there anything else I can assist you with?
+
+Customer: No, that's all. But I'm not happy with the whole process. It took too long, and I had to contact customer support to reactivate my account.
+
+Agent: I understand your frustration, Ms. Doe, and I apologize for any inconvenience caused. We take security very seriously, which is why we have multiple verification steps in place. However, I'll make sure to pass on your feedback to the relevant team. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help.
+
+Agent: You're welcome, Ms. Doe. If you have any further questions or concerns, please don't hesitate to contact us. Have a great day!
+
+Customer: You too. Goodbye.
+
+Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""How might I reactivate my account to purchase a vacuum cleaner?"",
+      ""agent_summary_solution"": ""Your account was deactivated due to security reasons. I have resent the reactivation instructions to your email. You also needed to reset your password, which has been done. Please let me know if there's anything else.""
+    },
+    {
+      ""customer_summary_question"": ""I haven't received the reactivation email."",
+      ""agent_summary_solution"": ""I have resent the reactivation instructions to your email. Please check your inbox again.""
+    },
+    {
+      ""customer_summary_question"": ""I don't remember my old password."",
+      ""agent_summary_solution"": ""I have reset your password, and you should receive an email with the new login details shortly.""
+    },
+    {
+      ""customer_summary_question"": ""The reactivation process took too long and was inconvenient."",
+      ""agent_summary_solution"": ""I understand your frustration, and I apologize for any inconvenience caused. I'll make sure to pass on your feedback to the relevant team. If you have any further questions or concerns, please don't hesitate to contact us.""
+    }
+  ]
+}"
+zero_shot_api,ca1fd4e3707fd21f,other,__missing__,True,,,"Agent: Thank you for calling BrownBox Customer Support. My name is Alex. How can I assist you today?
+
+Customer: Hi Alex, I am having trouble tracking my order for a pram/stroller. I ordered it two weeks ago, and I haven't received any updates on the delivery.
+
+Agent: I'm sorry to hear that, sir. May I have your name and order number, please?
+
+Customer: My name is John, and my order number is BB123456789.
+
+Agent: Thank you, John. Let me check the status of your order. Please hold for a moment.
+
+(Customer is put on hold for a minute)
+
+Agent: Thank you for waiting, John. I see that your order is still in transit and is expected to be delivered within the next few days. However, I understand that it's frustrating not to have any updates on the delivery. Let me check with our logistics team to see if there is any issue with the delivery.
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting, John. I apologize for the delay in the delivery of your order. Our logistics team informed me that there was a delay in the shipment due to unforeseen circumstances. However, they assured me that the order will be delivered by tomorrow.
+
+Customer: That's not acceptable, Alex. I ordered the pram/stroller for a specific event, and now I won't have it on time. This is very disappointing.
+
+Agent: I understand your frustration, John. I'm sorry for the inconvenience caused. Let me see if there is anything we can do to expedite the delivery process. May I place you on hold for a moment while I access the information?
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting, John. I have checked with our logistics team, and unfortunately, there is no way to expedite the delivery process. However, I can offer you a full refund for the order and compensate you with a $50 gift card for the inconvenience caused. Would that be acceptable to you?
+
+Customer: I appreciate your offer, Alex. However, I really need the pram/stroller for the event. Is there anything else you can do?
+
+Agent: I understand, John. Let me see if there is any other option available. May I place you on hold for a moment while I access the information?
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting, John. I have checked with our logistics team, and they informed me that there is a possibility of delivering the order by today evening. However, I cannot guarantee it since it's dependent on the delivery partner's availability. Would you like me to try and arrange for the same?
+
+Customer: Yes, please. That would be great if you could arrange for the delivery by today evening.
+
+Agent: Sure, John. Let me see if I can arrange for the same. May I place you on hold for a moment while I access the information?
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting, John. I have arranged for the delivery of your order by today evening. I have also waived off the shipping charges for the inconvenience caused. You will receive an email with the updated delivery details shortly.
+
+Customer: Thank you, Alex. I appreciate your effort to resolve the issue. I hope the delivery goes smoothly.
+
+Agent: You're welcome, John. I'm glad I could assist you. If you have any further questions or concerns, please don't hesitate to reach out to us.
+
+Customer: Alright, I will. Thank you again, Alex. Have a good day!
+
+Agent: You're welcome, John. Thank you for contacting BrownBox Customer Support. Have a great day too!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the status of my order BB123456789 for a pram/stroller?"",
+      ""agent_summary_solution"": ""John's order is still in transit and is expected to be delivered within a few days. However, due to unforeseen circumstances, there was a delay in the shipment. The logistics team informed Alex that the order will be delivered by tomorrow. Alex offered a full refund and a $50 gift card for the inconvenience, but John still wanted the pram/stroller for the event. Alex arranged for the delivery of the order by today evening and waived off the shipping charges.""
+    }
+  ]
+}"
+zero_shot_api,5cec5df6201a8a1d,returns,__missing__,True,,,"Agent: Thank you for calling BrownBox Customer Support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah, I am calling regarding my order for a water purifier. I received a faulty product, and I want to return it.
+
+Agent: I am sorry to hear that, sir. Can you please provide me with the order number and your name?
+
+Customer: The order number is #BB123456, and my name is David Johnson.
+
+Agent: Thank you for the information, David. I am sorry for the inconvenience caused. Let me check the details of your order.
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for your patience, David. I have checked the details of your order, and I see that you are eligible for a return and refund. We will arrange for a pickup of the product from your location. May I know the reason for the return?
+
+Customer: The product is not working as expected. I want a refund for the product and the courier charges I paid for the delivery.
+
+Agent: I understand your concern, David. I will arrange for a pickup of the product from your location and process the refund for the product. However, we do not provide reimbursement for courier charges for return. I apologize for the inconvenience caused.
+
+Customer: That's not acceptable. I paid for the courier charges to receive a working product, and now I have to pay again for the return. It's not fair.
+
+Agent: I understand your frustration, David. However, as per our policy, we do not provide reimbursement for courier charges for return. Is there anything else I can assist you with?
+
+Customer: No, I want to speak with your supervisor. This is not fair.
+
+Agent: I apologize for the inconvenience caused, David. Please hold on while I transfer your call to my supervisor.
+
+(Customer is put on hold for a few minutes)
+
+Supervisor: Hi David, this is Mike, the supervisor. I understand that you are facing issues with the reimbursement of courier charges for the return of a water purifier. Can you please provide me with the details of your order?
+
+Customer: Hi Mike, the order number is #BB123456, and my name is David Johnson.
+
+Supervisor: Thank you for the information, David. I apologize for the inconvenience caused. Let me check the details of your order.
+
+(Customer is put on hold for a few minutes)
+
+Supervisor: Thank you for your patience, David. I have checked the details of your order, and I see that you are eligible for a return and refund. I understand your concern regarding the courier charges for return. As a one-time exception, we will reimburse the courier charges for the return of the product. Please provide me with the details of the courier charges, and we will process the reimbursement.
+
+Customer: Thank you, Mike. The courier charges were $25.
+
+Supervisor: Thank you for the details, David. We will process the reimbursement of $25 to your account within the next 24 hours. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help, Mike.
+
+Supervisor: You're welcome, David. I apologize for the inconvenience caused. If you have any further questions or need assistance in the future, feel free to reach out. Have a great day!
+
+Customer: You too, Mike. Goodbye!
+
+Supervisor: Goodbye, and take care!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the issue with the customer's order?"",
+      ""agent_summary_solution"": ""The customer received a faulty water purifier and wants to return it for a refund, including the courier charges.""
+    },
+    {
+      ""customer_summary_question"": ""What is the customer's order number and name?"",
+      ""agent_summary_solution"": ""The customer's order number is #BB123456 and the customer's name is David Johnson.""
+    },
+    {
+      ""customer_summary_question"": ""What is the customer's return and refund eligibility?"",
+      ""agent_summary_solution"": ""The customer is eligible for a return and refund.""
+    },
+    {
+      ""customer_summary_question"": ""What is the customer's reason for return?"",
+      ""agent_summary_solution"": ""The product is not working as expected.""
+    },
+    {
+      ""customer_summary_question"": ""What is the customer's request regarding the courier charges?"",
+      ""agent_summary_solution"": ""The customer wants a refund for the courier charges for the return.""
+    },
+    {
+      ""customer_summary_question"": ""What is the company's policy regarding the reimbursement of courier charges for return?"",
+      ""agent_summary_solution"": ""As per the company's policy, they do not provide reimbursement for courier charges for return.""
+    },
+    {
+      ""customer_summary_question"": ""What is the final decision regarding the reimbursement of courier charges?"",
+      ""agent_summary_solution"": ""As a one-time exception, the company will reimburse the courier charges for the return of the product.""
+    }
+  ]
+}"
+few_shot_api,d3800d40707044a6,returns,__missing__,True,,,"Agent: Thank you for calling BrownBox Customer Support. My name is Alex. How may I assist you today?
+
+Customer: Hi Alex, I'm calling regarding my recent purchase of a smartwatch.
+
+Agent: Sure, I'll be happy to help you. May I know what the issue is?
+
+Customer: I received the smartwatch, but it's not what I expected. So, I want to return it and get a refund.
+
+Agent: I'm sorry to hear that. May I know if you purchased the smartwatch using Cash on Delivery (CoD)?
+
+Customer: Yes, I did.
+
+Agent: Alright, in that case, you can initiate the return and refund process by requesting a return on our website. Once the product is received and verified, we will initiate the refund process. The refund will be credited to your bank account within 5-7 business days.
+
+Customer: 5-7 business days? That's too long. I need the refund as soon as possible.
+
+Agent: I understand your concern, but the refund timeline for CoD purchases is longer than other payment methods due to the verification process involved. However, we will do our best to expedite the process for you.
+
+Customer: I'm not satisfied with this. Can't you do anything to make the process faster?
+
+Agent: I'm sorry, but the refund timeline is fixed, and we cannot expedite the process beyond the standard timeline. However, I can assure you that we will process your refund as soon as possible.
+
+Customer: This is unacceptable. I want to speak to your supervisor.
+
+Agent: I apologize for the inconvenience caused, but I assure you that I'm capable of handling your query. However, if you still wish to speak to my supervisor, I can transfer the call.
+
+Customer: Yes, transfer the call.
+
+Agent: Sure, please hold while I transfer your call to my supervisor.
+
+[Agent puts the customer on hold and transfers the call to the supervisor]
+
+Supervisor: Hello, this is Jane, the supervisor. How may I assist you today?
+
+Customer: Hi Jane, I'm calling regarding the refund timeline for my CoD purchase of a smartwatch. The agent I spoke to earlier said it would take 5-7 business days, which is too long.
+
+Supervisor: I'm sorry to hear that. May I know your order number and the name of the agent you spoke to?
+
+Customer: My order number is 123456789, and the agent's name was Alex.
+
+Supervisor: Thank you for the information. I will check the status of your refund and see if there is any way we can expedite the process. Can you please hold for a moment?
+
+Customer: Sure.
+
+[Supervisor puts the customer on hold and checks the status of the refund]
+
+Supervisor: Thank you for holding. I have checked the status of your refund, and I see that it's currently in the verification process. However, I have spoken to our finance team, and we will do our best to expedite the process for you. You should receive the refund within 3-4 business days.
+
+Customer: That's better. Thank you for your help.
+
+Supervisor: You're welcome. Is there anything else I can assist you with?
+
+Customer: No, that's all.
+
+Supervisor: Alright, thank you for choosing BrownBox, and have a good day.
+
+Customer: Thank you, bye.
+
+Supervisor: Bye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the process to return a CoD purchase and get a refund?"",
+      ""agent_summary_solution"": ""To return a CoD purchase and get a refund, initiate the return on our website. Once the product is received and verified, the refund will be credited to the bank account within 5-7 business days.""
+    },
+    {
+      ""customer_summary_question"": ""Is there a way to expedite the refund process beyond the standard timeline?"",
+      ""agent_summary_solution"": ""The refund timeline is fixed, and we cannot expedite the process beyond the standard timeline. However, we will process the refund as soon as possible.""
+    },
+    {
+      ""customer_summary_question"": ""Can the supervisor expedite the refund process for a CoD purchase?"",
+      ""agent_summary_solution"": ""The supervisor has spoken to the finance team, and the customer should receive the refund within 3-4 business days.""
+    }
+  ]
+}"
+few_shot_api,84ec2494dd962800,account,__missing__,True,,,"Agent: Hello, thank you for contacting BrownBox customer support. My name is Emily. How may I assist you today?
+
+Customer: Hi Emily, I'm trying to reactivate my account to purchase a vacuum cleaner, but it's not working.
+
+Agent: I'm sorry to hear that. May I have your account username or email address to pull up your information?
+
+Customer: Yes, my email address is janedoe@gmail.com.
+
+Agent: Thank you, Ms. Doe. I see that your account is currently inactive. May I know the reason for deactivation?
+
+Customer: I'm not sure. I haven't used it in a while, but I need to reactivate it now.
+
+Agent: I understand. Let me check that for you. Please bear with me for a moment.
+
+(Customer is put on hold)
+
+Agent: Thank you for waiting, Ms. Doe. I've checked your account, and it seems that it was deactivated due to security reasons. We sent an email to your registered email address with instructions on how to reactivate it.
+
+Customer: I never received any email. Can you resend it to me?
+
+Agent: Of course. May I confirm your email address once again?
+
+Customer: It's janedoe@gmail.com.
+
+Agent: Thank you. I've sent the email to your address. Can you please check your inbox and let me know if you've received it?
+
+Customer: Yes, I've received it. It says I need to reset my password to reactivate my account. But I don't remember my old password.
+
+Agent: No problem. We can reset your password for you. May I have your registered phone number to verify your identity?
+
+Customer: Sure, it's 123-456-7890.
+
+Agent: Thank you. I'm going to send you a verification code to that number. Please provide me with the code once you receive it.
+
+(Customer receives the code and provides it to the agent)
+
+Agent: Thank you, Ms. Doe. I've verified your identity, and I'm going to reset your password now. Please hold on for a moment.
+
+(Customer is put on hold)
+
+Agent: Thank you for waiting, Ms. Doe. I've reset your password, and you should receive an email with the new login details shortly.
+
+Customer: Okay, I received it. I'm able to login now. Thank you for your help.
+
+Agent: You're welcome, Ms. Doe. Is there anything else I can assist you with?
+
+Customer: No, that's all. But I'm not happy with the whole process. It took too long, and I had to contact customer support to reactivate my account.
+
+Agent: I understand your frustration, Ms. Doe, and I apologize for any inconvenience caused. We take security very seriously, which is why we have multiple verification steps in place. However, I'll make sure to pass on your feedback to the relevant team. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help.
+
+Agent: You're welcome, Ms. Doe. If you have any further questions or concerns, please don't hesitate to contact us. Have a great day!
+
+Customer: You too. Goodbye.
+
+Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""How might I reactivate my account to purchase a vacuum cleaner?"",
+      ""agent_summary_solution"": ""Your account was deactivated due to security reasons. I have resent the reactivation instructions to your email. You also needed to reset your password, which has been done. Please let me know if there's anything else.""
+    },
+    {
+      ""customer_summary_question"": ""I haven't received the reactivation email."",
+      ""agent_summary_solution"": ""I have resent the reactivation instructions to your email. Please check your inbox again.""
+    },
+    {
+      ""customer_summary_question"": ""I don't remember my old password."",
+      ""agent_summary_solution"": ""I have reset your password, and you should receive an email with the new login details shortly.""
+    },
+    {
+      ""customer_summary_question"": ""The reactivation process took too long and was inconvenient."",
+      ""agent_summary_solution"": ""I understand your frustration, and I apologize for any inconvenience caused. I'll make sure to pass on your feedback to the relevant team. If you have any further questions or concerns, please don't hesitate to contact us.""
+    }
+  ]
+}"
+few_shot_api,ca1fd4e3707fd21f,other,__missing__,True,,,"Agent: Thank you for calling BrownBox Customer Support. My name is Alex. How can I assist you today?
+
+Customer: Hi Alex, I am having trouble tracking my order for a pram/stroller. I ordered it two weeks ago, and I haven't received any updates on the delivery.
+
+Agent: I'm sorry to hear that, sir. May I have your name and order number, please?
+
+Customer: My name is John, and my order number is BB123456789.
+
+Agent: Thank you, John. Let me check the status of your order. Please hold for a moment.
+
+(Customer is put on hold for a minute)
+
+Agent: Thank you for waiting, John. I see that your order is still in transit and is expected to be delivered within the next few days. However, I understand that it's frustrating not to have any updates on the delivery. Let me check with our logistics team to see if there is any issue with the delivery.
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting, John. I apologize for the delay in the delivery of your order. Our logistics team informed me that there was a delay in the shipment due to unforeseen circumstances. However, they assured me that the order will be delivered by tomorrow.
+
+Customer: That's not acceptable, Alex. I ordered the pram/stroller for a specific event, and now I won't have it on time. This is very disappointing.
+
+Agent: I understand your frustration, John. I'm sorry for the inconvenience caused. Let me see if there is anything we can do to expedite the delivery process. May I place you on hold for a moment while I access the information?
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting, John. I have checked with our logistics team, and unfortunately, there is no way to expedite the delivery process. However, I can offer you a full refund for the order and compensate you with a $50 gift card for the inconvenience caused. Would that be acceptable to you?
+
+Customer: I appreciate your offer, Alex. However, I really need the pram/stroller for the event. Is there anything else you can do?
+
+Agent: I understand, John. Let me see if there is any other option available. May I place you on hold for a moment while I access the information?
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting, John. I have checked with our logistics team, and they informed me that there is a possibility of delivering the order by today evening. However, I cannot guarantee it since it's dependent on the delivery partner's availability. Would you like me to try and arrange for the same?
+
+Customer: Yes, please. That would be great if you could arrange for the delivery by today evening.
+
+Agent: Sure, John. Let me see if I can arrange for the same. May I place you on hold for a moment while I access the information?
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting, John. I have arranged for the delivery of your order by today evening. I have also waived off the shipping charges for the inconvenience caused. You will receive an email with the updated delivery details shortly.
+
+Customer: Thank you, Alex. I appreciate your effort to resolve the issue. I hope the delivery goes smoothly.
+
+Agent: You're welcome, John. I'm glad I could assist you. If you have any further questions or concerns, please don't hesitate to reach out to us.
+
+Customer: Alright, I will. Thank you again, Alex. Have a good day!
+
+Agent: You're welcome, John. Thank you for contacting BrownBox Customer Support. Have a great day too!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the status of my order BB123456789 for a pram/stroller?"",
+      ""agent_summary_solution"": ""John's order is still in transit and is expected to be delivered within a few days. However, due to unforeseen circumstances, there was a delay in the shipment. The logistics team informed Alex that the order will be delivered by tomorrow. Alex offered a full refund and a $50 gift card for the inconvenience, but John still wanted the pram/stroller for the event. Alex arranged for the delivery of the order by today evening and waived off the shipping charges.""
+    }
+  ]
+}"
+few_shot_api,e0ce11d0d93f5179,other,__missing__,True,,,"Agent: Thank you for contacting BrownBox customer support. My name is John. How can I assist you today?
+
+Customer: Hi John. I ordered a printer from your website a week ago, but I haven't received it yet. I tried tracking the order, but I'm unable to do so. Can you help me with this?
+
+Agent: I'm sorry to hear that, sir. I understand your concern. May I know your order number, please?
+
+Customer: Sure, it's BB123456.
+
+Agent: Thank you. Let me check the status of your order. (Customer is put on hold) Thank you for waiting, sir. I've checked the status of your order, and it seems that the order is still in transit. Unfortunately, there seems to be a delay in the delivery due to unforeseen circumstances.
+
+Customer: What kind of unforeseen circumstances? And when can I expect to receive my order?
+
+Agent: I'm sorry, sir. I don't have the exact details of the delay, but I can assure you that we're doing everything we can to get your order delivered to you as soon as possible. As for the delivery date, I'm afraid I can't give you an exact date, but I can check with our logistics team to get an estimate. Would you like me to do that?
+
+Customer: Yes, please. I need to know when I can expect to receive my order.
+
+Agent: Sure, sir. Let me check with our logistics team. (Customer is put on hold) Thank you for waiting, sir. I've checked with our logistics team, and they have informed me that your order should be delivered within the next three business days.
+
+Customer: Okay, that's good to know. But I'm still unable to track my order. Can you help me with that?
+
+Agent: I understand, sir. Let me check the tracking details of your order. (Customer is put on hold) Thank you for waiting, sir. I'm sorry to inform you that there seems to be an issue with the tracking information for your order. I apologize for the inconvenience caused. However, I can assure you that your order is still in transit, and you should receive it within the next three business days.
+
+Customer: Alright, I'll wait for the delivery then. But I'm not happy with the delay and the tracking issue. Can you compensate me for the inconvenience caused?
+
+Agent: I'm sorry to hear that, sir. I understand your frustration. Let me check if there's anything we can do to compensate you for the inconvenience caused. (Customer is put on hold) Thank you for waiting, sir. I've checked with my supervisor, and we can offer you a discount code that you can use on your next purchase with us. Would that be acceptable to you?
+
+Customer: Yes, that would be great. Thank you.
+
+Agent: You're welcome, sir. I apologize again for the inconvenience caused. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help, John.
+
+Agent: You're welcome, sir. Have a great day!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the status of my order BB123456 that I placed a week ago?"",
+      ""agent_summary_solution"": ""The order is still in transit and there is a delay in delivery due to unforeseen circumstances. The estimated delivery date is within the next three business days.""
+    },
+    {
+      ""customer_summary_question"": ""Why is there a delay in the delivery of my order?"",
+      ""agent_summary_solution"": ""I'm sorry, but I don't have the exact details of the delay. However, I can assure you that the company is doing everything to get the order delivered as soon as possible.""
+    },
+    {
+      ""customer_summary_question"": ""Can you help me track my order?"",
+      ""agent_summary_solution"": ""I apologize, but there seems to be an issue with the tracking information for your order. However, I can assure you that your order is still in transit and you should receive it within the next three business days.""
+    },
+    {
+      ""customer_summary_question"": ""Can you compensate me for the inconvenience caused?"",
+      ""agent_summary_solution"": ""We can offer you a discount code that you can use on your next purchase with us for the inconvenience caused.""
+    }
+  ]
+}"
+few_shot_api,89896a95da94e5cd,returns,__missing__,True,,,"Agent: Thank you for calling BrownBox Customer Support. My name is John. How may I assist you today?
+
+Customer: Hi John, I recently purchased a backpack from your website, and I want to return it. It's been just a week since I received it, and it's not meeting my expectations.
+
+Agent: I'm sorry to hear that you're not satisfied with your purchase. May I know the reason for the return?
+
+Customer: Well, the backpack is not as spacious as I thought it would be, and it's not suitable for my needs.
+
+Agent: I understand your concern, but I'm afraid we can't accept the return of the backpack in this case.
+
+Customer: What do you mean? Why can't I return it?
+
+Agent: I apologize for any confusion. According to our return policy, we don't accept returns for backpacks that have been used or show signs of wear and tear. Since you've used the backpack, we can't accept the return.
+
+Customer: This is ridiculous. How am I supposed to know if the backpack is suitable for my needs without using it?
+
+Agent: I understand your frustration, but unfortunately, we can't accept returns for items that have been used or show signs of wear and tear. However, we can assist you in troubleshooting any issues you may be facing with the backpack.
+
+Customer: I don't want to troubleshoot anything. I just want to return the backpack and get a refund.
+
+Agent: I'm sorry, but that's not possible in this case. However, we can offer you a discount on your next purchase as a gesture of goodwill.
+
+Customer: That's not good enough. I want my money back.
+
+Agent: I understand your frustration, but I'm afraid that's not possible. However, I assure you that we'll do everything we can to make sure you're satisfied with your future purchases from BrownBox.
+
+Customer: This is unacceptable. I want to speak to your supervisor.
+
+Agent: I understand. Please hold on for a moment, and I'll transfer you to my supervisor.
+
+(Customer is put on hold for a few minutes.)
+
+Supervisor: Hi, this is Jane, the supervisor. How may I assist you today?
+
+Customer: Hi Jane, I'm not satisfied with the response I received from John. I want to return my backpack and get a refund.
+
+Supervisor: I'm sorry to hear that you're not satisfied with your purchase. However, I'm afraid that we can't accept returns for used items. Our return policy is clearly stated on our website and during the checkout process.
+
+Customer: I understand that, but I don't think it's fair that I can't return the backpack just because I used it once.
+
+Supervisor: I understand your concern, but the policy is in place to ensure that we can provide our customers with high-quality products. However, as a gesture of goodwill, we can offer you a discount on your next purchase.
+
+Customer: That's not good enough. I want my money back.
+
+Supervisor: I'm sorry, but that's not possible in this case. However, I assure you that we'll do everything we can to make sure you're satisfied with your future purchases from BrownBox.
+
+Customer: Okay, I guess I have no other option. I'll take the discount on my next purchase.
+
+Supervisor: Great, I'm glad we could come to a resolution. Is there anything else I can assist you with today?
+
+Customer: No, that's all. Thanks for your help, Jane.
+
+Supervisor: You're welcome. Have a great day!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""Why can't I return the backpack since I used it only once?"",
+      ""agent_summary_solution"": ""The return policy doesn't allow returns for used items or those that show signs of wear and tear.""
+    },
+    {
+      ""customer_summary_question"": ""Can I get a refund for the backpack?"",
+      ""agent_summary_solution"": ""No, the return policy doesn't allow for refunds in this case. However, a discount on the next purchase can be offered as a gesture of goodwill.""
+    }
+  ]
+}"
+zero_shot_api,9b99005960ee21ac,other,shipping,False,1.0,The customer is complaining that their jeans have not been delivered yet and expresses anger about the delay.,"Agent: Hello, thank you for calling BrownBox Customer Support. My name is Sarah, how may I assist you today?
+
+Customer: Hi Sarah, I'm calling because my jeans haven't been delivered yet.
+
+Agent: I'm sorry to hear that. Can you please provide me with your order number so I can take a look?
+
+Customer: Sure, it's 987654.
+
+Agent: Thank you. I can see that your order has reached the nearest hub, but it hasn't been out for delivery yet. I apologize for the inconvenience caused. Let me check with the delivery team to see what's going on. Can you please hold for a moment?
+
+Customer: Okay.
+
+(Agent puts the call on hold, checks with the delivery team, and comes back on the line.)
+
+Agent: Thank you for holding. I apologize for the delay. Our delivery team informed me that there was a delay in processing your order due to a technical issue. However, it has been resolved now, and your order will be out for delivery tomorrow. I'm sorry for the inconvenience caused.
+
+Customer: This is ridiculous. I needed the jeans for an event today, and now I won't have them.
+
+Agent: I understand your frustration, and I apologize for the inconvenience caused. I will escalate this issue to our senior team to ensure that this doesn't happen in the future. Is there anything else I can assist you with?
+
+Customer: No, I just want my jeans.
+
+Agent: I understand. We will do our best to ensure that you receive them tomorrow. Thank you for your patience and understanding. If you have any further questions or concerns, please don't hesitate to contact us. Have a good day!
+
+Customer: Okay, bye.
+
+Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the issue with my order?"",
+      ""agent_summary_solution"": ""The agent informed the customer that there was a delay in processing the order due to a technical issue, but it has been resolved and the order will be delivered the next day. The agent also apologized for the inconvenience and assured the customer that the issue will be escalated to the senior team to prevent future occurrences.""
+    }
+  ]
+}"
+zero_shot_api,1ca31f0019644fc2,other,product,False,1.0,The customer is inquiring about product warranty details and the interaction resolves satisfactorily with a positive tone.,"Agent: Thank you for calling BrownBox Customer Support. My name is John. How may I assist you today?
+
+Customer: Hi John, this is Tom. I have a question regarding the warranty for an inverter I purchased from your website.
+
+Agent: Sure, Tom. I'd be happy to assist you with that. Can you please provide me with your order number or email address associated with the purchase?
+
+Customer: Yes, my order number is BB987654321.
+
+Agent: Thank you, Tom. I see that you ordered a 2000 watt inverter. Can you please tell me what the issue is with the warranty?
+
+Customer: Well, I received the inverter a few days ago, and I'm not sure when the warranty starts. Can you help me determine the start date?
+
+Agent: Absolutely, Tom. The warranty for the inverter starts from the date of purchase. So, in your case, the warranty would have started from the day you placed the order.
+
+Customer: Oh, I see. Thank you for clarifying that, John.
+
+Agent: You're welcome, Tom. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help.
+
+Agent: It was my pleasure, Tom. If you have any other questions or concerns in the future, feel free to reach out to us. We value your business and strive to provide the best customer experience.
+
+Customer: I appreciate your assistance, John. Have a great day!
+
+Agent: Thank you, Tom. You too!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""When does the warranty start for the 2000 watt inverter that I purchased from BrownBox's website?"",
+      ""agent_summary_solution"": ""The warranty for the inverter starts from the date of purchase. So, in your case, the warranty would have started from the day you placed the order.""
+    }
+  ]
+}"
+zero_shot_api,89bb024f99850b92,other,shipping,False,1.0,"The customer contacted support to check the order status, shipping courier details, and expected delivery date.","Agent: Thank you for calling BrownBox Customer Support. This is Sarah. How may I assist you today?
+
+Customer: Hi Sarah, I recently purchased a kitchen chimney from your website and wanted to confirm the order status.
+
+Agent: Sure, I can assist you with that. May I have your order number, please?
+
+Customer: Yes, my order number is #BB123456.
+
+Agent: Thank you for providing that information. Let me check the status of your order. Please bear with me for a moment.
+
+[Agent puts the customer on hold briefly to check the issue]
+
+Agent: Thank you for waiting. I see that your order has been confirmed, and the product has been dispatched. You should receive it within the next 2-3 business days.
+
+Customer: That's great to hear. Can you please confirm the courier details and the expected delivery date?
+
+Agent: Sure, let me check that for you. Please bear with me for a moment.
+
+[Agent puts the customer on hold briefly to check the issue]
+
+Agent: Thank you for waiting. I see that your order has been shipped through XYZ courier, and the expected delivery date is 25th August 2021.
+
+Customer: Okay, thank you for the information.
+
+Agent: You're welcome. Is there anything else I can assist you with?
+
+Customer: No, that's all for now. Thank you for your help, Sarah.
+
+Agent: You're welcome! If you have any further questions or need assistance in the future, feel free to reach out. Have a great day!
+
+Customer: You too, Sarah. Goodbye!
+
+Agent: Goodbye, and take care!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""Can you confirm the order status of my kitchen chimney?"",
+      ""agent_summary_solution"": ""Your order has been confirmed and the product has been dispatched. You should receive it within the next 2-3 business days.""
+    },
+    {
+      ""customer_summary_question"": ""Can you confirm the courier details and the expected delivery date?"",
+      ""agent_summary_solution"": ""Your order has been shipped through XYZ courier, and the expected delivery date is 25th August 2021.""
+    }
+  ]
+}"
+zero_shot_api,d6375c81535978f9,other,billing,False,1.0,"The customer is contacting support specifically regarding a missing invoice for their purchase, which falls under billing.","Agent: Hello, thank you for calling BrownBox Customer Support. My name is Alex, how may I assist you today?
+
+Customer: Hi Alex, I'm calling because I haven't received the invoice for my Kitchen Chimney purchase.
+
+Agent: I'm sorry to hear that. Can you please provide me with your order number so I can take a look?
+
+Customer: Sure, it's 654321.
+
+Agent: Thank you. I see that your order was placed last week, and you haven't received the invoice yet. Is that correct?
+
+Customer: Yes, that's right.
+
+Agent: I apologize for the inconvenience caused. Let me check with our billing team to see what's going on. Can you please hold for a moment?
+
+Customer: Okay.
+
+(Agent puts the call on hold, checks with the billing team, and comes back on the line.)
+
+Agent: Thank you for holding. I apologize for the delay. Our billing team informed me that there was a technical glitch, and the invoice was not generated. However, they have generated the invoice now, and it will be sent to your registered email address shortly.
+
+Customer: Okay. But I need it urgently for tax purposes. Can you send it to me right away?
+
+Agent: I understand your urgency. Let me check if there is any way we can expedite the process. Can you please provide me with your email address?
+
+Customer: Sure, it's john.doe@email.com.
+
+Agent: Thank you. I have forwarded your request to our billing team, and they will send you the invoice within the next hour. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help.
+
+Agent: You're welcome. I apologize for the inconvenience caused. If you have any further questions or concerns, please don't hesitate to contact us. Have a good day!
+
+Customer: Thank you, you too.
+
+Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""I haven't received the invoice for my Kitchen Chimney purchase."",
+      ""agent_summary_solution"": ""The invoice was not generated due to a technical glitch. It has been resolved, and the invoice will be sent to the customer's registered email address within an hour.""
+    }
+  ]
+}"
+zero_shot_api,4c2c1a9e218911a7,other,shipping,False,1.0,The customer is complaining about a delayed printer shipment that did not arrive on time.,"Agent: Hello, thank you for calling BrownBox Customer Support. My name is Sarah, how may I assist you today?
+
+Customer: Hi, I'm calling about my order. I was supposed to receive a printer yesterday, but I haven't received it yet. I'm extremely frustrated with your company.
+
+Agent: I'm so sorry to hear that you haven't received your printer yet. Let me take a look at your order and see what's going on. May I have your order number and email address, please?
+
+Customer: My order number is 123456789, and my email address is johndoe@email.com.
+
+Agent: Thank you, John. I see that your order was shipped yesterday, but it looks like it's been delayed. I apologize for any inconvenience this may have caused you. Let me see what I can do to help.
+
+Customer: How could this happen? I needed the printer for an important meeting today. This is unacceptable.
+
+Agent: I understand how frustrating this must be for you, John. I'm really sorry about this. I'm going to contact the carrier right away to see what's going on. Can I put you on hold for a few minutes while I look into this?
+
+Customer: Fine, but please hurry. I don't have all day.
+
+Agent: Thank you for your patience, John. I just spoke with the carrier, and it looks like your package was delayed due to some unforeseen circumstances. I'm really sorry about this. I've already initiated a request for the package to be delivered as soon as possible. I'll make sure to keep an eye on it and follow up with you as soon as I have an update.
+
+Customer: This is ridiculous. I can't believe this is happening. What am I supposed to do now?
+
+Agent: I completely understand your frustration, John. I'm doing everything I can to get your package to you as soon as possible. In the meantime, is there anything else I can assist you with?
+
+Customer: No, I just want my printer. This is unacceptable.
+
+Agent: I completely understand, John. I'm doing everything I can to get your package to you as soon as possible. I apologize again for the inconvenience this has caused you. If there's anything else I can do to help, please don't hesitate to let me know.
+
+Customer: Fine, whatever. Just let me know when my package will arrive.
+
+Agent: Absolutely, John. I'll keep an eye on it and follow up with you as soon as I have an update. Thank you for your patience, and I'm sorry again for the inconvenience.
+
+Customer: Whatever. *click* 
+
+Agent: I'm sorry again for the delay, John. If you have any further questions or concerns, please don't hesitate to contact us. Have a good day.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the problem with the customer's order?"",
+      ""agent_summary_solution"": ""The customer's order, specifically a printer, has not been received despite being delayed and shipped. The agent has initiated a request for the package to be delivered as soon as possible and will follow up with the customer as soon as there is an update.""
+    }
+  ]
+}"
+zero_shot_api,c7fbd3678e3bfd32,other,shipping,False,1.0,"The customer is contacting support regarding a delivery delay and missing parcel transit issues, expressing frustration with express shipping failure.","Agent: Hello, thank you for contacting BrownBox customer support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah, I'm calling about my order. I received a notification that my shorts are out for delivery, but it's been two days, and I haven't received them yet.
+
+Agent: I'm sorry to hear that. May I please have your order number, so I can check the status of your delivery?
+
+Customer: Sure, my order number is BB123456.
+
+Agent: Thank you. I see that your order was shipped two days ago and is out for delivery. However, it seems to have been delayed. I apologize for the inconvenience. Can you please provide me with your delivery address?
+
+Customer: My delivery address is 123 Main Street.
+
+Agent: Thank you. I'm checking the status of your delivery with our shipping partner. Please bear with me for a moment.
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting. I have spoken to our shipping partner, and they have informed me that there was a delay in the delivery of your package due to unforeseen circumstances. However, they have assured me that it will be delivered by the end of the day today.
+
+Customer: This is unacceptable. I paid for express shipping, and I need the shorts for an event tomorrow. Can't you do anything to expedite the delivery?
+
+Agent: I understand your frustration, and I apologize for the inconvenience. Unfortunately, we are unable to expedite the delivery as it is already out for delivery. However, I can offer you a partial refund on your shipping charges as a gesture of goodwill.
+
+Customer: Fine, I'll take the refund. But I need the shorts by tomorrow. What if they don't arrive?
+
+Agent: I understand your concern. In the unlikely event that your package does not arrive by tomorrow, please contact us, and we will work with you to resolve the issue.
+
+Customer: Okay, I'll wait for the delivery today and contact you if I don't receive it. Thank you for your help.
+
+Agent: You're welcome. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now.
+
+Agent: Thank you for contacting BrownBox customer support. Have a great day!
+
+Customer: *hangs up*
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the status of my order BB123456 that was supposed to be delivered two days ago?"",
+      ""agent_summary_solution"": ""The order was delayed but will be delivered by the end of the day today. A partial refund on shipping charges will be provided as a gesture of goodwill.""
+    },
+    {
+      ""customer_summary_question"": ""What if the package does not arrive by tomorrow?"",
+      ""agent_summary_solution"": ""In that case, the customer should contact customer support, and they will work with the customer to resolve the issue.""
+    }
+  ]
+}"
+zero_shot_api,615658d7de550986,other,shipping,False,1.0,"The customer is complaining about a failed delivery attempt and a delay in receiving their mobile phone, which falls directly under shipping.","Agent: Thank you for calling BrownBox Customer Support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah, I'm calling about my recent order delivery. I was supposed to receive a mobile yesterday, but the delivery was not attempted again after the first try.
+
+Agent: I'm sorry to hear that. May I have your order number, please?
+
+Customer: Yes, it's 123456.
+
+Agent: Thank you for providing the order number. Let me check the status of your order. Please bear with me for a moment.
+
+[Agent puts the customer on hold for a minute]
+
+Agent: Thank you for waiting. I have checked the status of your order, and I can see that there was a delivery attempt made yesterday, but it was unsuccessful. I apologize for the inconvenience. Can you confirm your delivery address for me?
+
+Customer: Yes, my address is 123 Main Street, Anytown USA.
+
+Agent: Thank you. I can see that the address is correct in our system. Can you please tell me if there are any special instructions for the delivery person, such as a gate code or a specific entrance to use?
+
+Customer: No, there are no special instructions. The delivery person should be able to access my front door easily.
+
+Agent: Okay. I'm sorry for the inconvenience caused. I'll create a new delivery request for you, and our team will make sure that the delivery is attempted again as soon as possible. You'll receive an email with the updated delivery details shortly.
+
+Customer: Okay, but I need the mobile urgently. Can you expedite the delivery?
+
+Agent: I understand your urgency, but unfortunately, we cannot expedite the delivery at this time. However, I assure you that we'll do our best to ensure that the delivery is made as soon as possible.
+
+Customer: This is unacceptable. I need the mobile today, and I'm very disappointed with your service.
+
+Agent: I'm sorry to hear that, and I apologize for the inconvenience. Please be assured that we're doing everything we can to resolve this issue for you. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now.
+
+Agent: Okay. Once again, I apologize for the inconvenience caused, and I hope that we can resolve this issue to your satisfaction. If you have any further questions or concerns, please don't hesitate to contact us. Have a good day.
+
+Customer: Goodbye. 
+
+Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the issue with the customer's recent order delivery?"",
+      ""agent_summary_solution"": ""The delivery was not successful, and a new delivery request will be created. However, the customer cannot expedite the delivery, and it will be attempted as soon as possible.""
+    },
+    {
+      ""customer_summary_question"": ""What is the customer's order number?"",
+      ""agent_summary_solution"": ""The customer's order number is 123456.""
+    },
+    {
+      ""customer_summary_question"": ""What is the customer's delivery address?"",
+      ""agent_summary_solution"": ""The customer's delivery address is 123 Main Street, Anytown USA.""
+    },
+    {
+      ""customer_summary_question"": ""Are there any special instructions for the delivery person?"",
+      ""agent_summary_solution"": ""No, there are no special instructions for the delivery person.""
+    }
+  ]
+}"
+zero_shot_api,890b1923d4fd0de0,other,shipping,False,1.0,"The customer is inquiring about the order status and shipment of a printer, which falls under shipping.","Agent: Hello, thank you for contacting BrownBox customer support. My name is Alex. How can I assist you today?
+
+Customer: Hi Alex, I recently ordered a printer from your website and I wanted to check the order confirmation and status.
+
+Agent: Sure, I can definitely help you with that. Can you please provide me with your order number?
+
+Customer: Yes, it's #987654321.
+
+Agent: Thank you. I can see that the order has been confirmed, and the printer has been shipped. You should receive it within the next 2-3 business days. Is there anything else I can help you with?
+
+Customer: No, that's all. Thank you for your help.
+
+Agent: You're welcome. If you have any further questions or concerns, please don't hesitate to contact us. Have a great day!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the status of my order #987654321?"",
+      ""agent_summary_solution"": ""The order has been confirmed and shipped. It should be delivered within the next 2-3 business days.""
+    }
+  ]
+}"
+zero_shot_api,fd359ee432ff5b17,other,returns,False,1.0,The customer contacted support specifically to initiate a return because the shorts they purchased did not fit properly.,"Agent: Thank you for calling BrownBox Customer Support. My name is Tom. How may I assist you today?
+
+Customer: Hi Tom, I recently bought a pair of shorts from your website, but they don't fit me well. I want to return them.
+
+Agent: I'm sorry to hear that. May I know your order number and the reason for return?
+
+Customer: Sure, my order number is BB123456, and I want to return the shorts as they don't fit me well.
+
+Agent: Thank you for providing the details. To initiate the return process, I need to transfer your call to our Returns and Exchanges team. Please stay on the line while I transfer your call.
+
+[Agent transfers the call to the Returns and Exchanges team]
+
+Returns and Exchanges team: Thank you for calling BrownBox Returns and Exchanges. My name is Emily. How may I assist you today?
+
+Customer: Hi Emily, I recently bought a pair of shorts from your website, but they don't fit me well. I want to return them.
+
+Returns and Exchanges team: I'm sorry to hear that. May I know your order number and the reason for return?
+
+Customer: Sure, my order number is BB123456, and I want to return the shorts as they don't fit me well.
+
+Returns and Exchanges team: Thank you for providing the details. We will initiate the return process for you. However, we need to check the seller's return policy for the shorts.
+
+Customer: Okay, please let me know.
+
+Returns and Exchanges team: The seller's return policy for the shorts is that they accept returns within 30 days of delivery. However, the shorts must be in their original condition with tags attached to them.
+
+Customer: Okay, I understand. Can you help me with the return process?
+
+Returns and Exchanges team: Sure, I can help you with that. To process the return, we need to create a return request. Please provide me with your email address, and I will send you the return request.
+
+Customer: My email address is johndoe@email.com.
+
+Returns and Exchanges team: Thank you. I have sent you the return request to your email address. Please follow the instructions in the email to initiate the return process.
+
+Customer: Okay, I received the email. Do I need to pay any return fee?
+
+Returns and Exchanges team: No, you don't need to pay any return fee since the shorts are in their original condition.
+
+Customer: Okay, thank you for your help, Emily.
+
+Returns and Exchanges team: You're welcome! Is there anything else I can assist you with today?
+
+Customer: No, that's all for now.
+
+Returns and Exchanges team: Alright. Thank you for choosing BrownBox, and have a great day!
+
+Customer: You too. Goodbye!
+
+Returns and Exchanges team: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What do I need to return the shorts I bought from BrownBox?"",
+      ""agent_summary_solution"": ""To return the shorts, you need to initiate a return request. I have sent you the return request to your email address. Please follow the instructions in the email to initiate the return process.""
+    },
+    {
+      ""customer_summary_question"": ""Do I need to pay any return fee?"",
+      ""agent_summary_solution"": ""No, you don't need to pay any return fee since the shorts are in their original condition.""
+    }
+  ]
+}"
+few_shot_api,4c2c1a9e218911a7,other,shipping,False,1.0,The customer is upset because their printer order has not arrived on time and is delayed in transit by the carrier.,"Agent: Hello, thank you for calling BrownBox Customer Support. My name is Sarah, how may I assist you today?
+
+Customer: Hi, I'm calling about my order. I was supposed to receive a printer yesterday, but I haven't received it yet. I'm extremely frustrated with your company.
+
+Agent: I'm so sorry to hear that you haven't received your printer yet. Let me take a look at your order and see what's going on. May I have your order number and email address, please?
+
+Customer: My order number is 123456789, and my email address is johndoe@email.com.
+
+Agent: Thank you, John. I see that your order was shipped yesterday, but it looks like it's been delayed. I apologize for any inconvenience this may have caused you. Let me see what I can do to help.
+
+Customer: How could this happen? I needed the printer for an important meeting today. This is unacceptable.
+
+Agent: I understand how frustrating this must be for you, John. I'm really sorry about this. I'm going to contact the carrier right away to see what's going on. Can I put you on hold for a few minutes while I look into this?
+
+Customer: Fine, but please hurry. I don't have all day.
+
+Agent: Thank you for your patience, John. I just spoke with the carrier, and it looks like your package was delayed due to some unforeseen circumstances. I'm really sorry about this. I've already initiated a request for the package to be delivered as soon as possible. I'll make sure to keep an eye on it and follow up with you as soon as I have an update.
+
+Customer: This is ridiculous. I can't believe this is happening. What am I supposed to do now?
+
+Agent: I completely understand your frustration, John. I'm doing everything I can to get your package to you as soon as possible. In the meantime, is there anything else I can assist you with?
+
+Customer: No, I just want my printer. This is unacceptable.
+
+Agent: I completely understand, John. I'm doing everything I can to get your package to you as soon as possible. I apologize again for the inconvenience this has caused you. If there's anything else I can do to help, please don't hesitate to let me know.
+
+Customer: Fine, whatever. Just let me know when my package will arrive.
+
+Agent: Absolutely, John. I'll keep an eye on it and follow up with you as soon as I have an update. Thank you for your patience, and I'm sorry again for the inconvenience.
+
+Customer: Whatever. *click* 
+
+Agent: I'm sorry again for the delay, John. If you have any further questions or concerns, please don't hesitate to contact us. Have a good day.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the problem with the customer's order?"",
+      ""agent_summary_solution"": ""The customer's order, specifically a printer, has not been received despite being delayed and shipped. The agent has initiated a request for the package to be delivered as soon as possible and will follow up with the customer as soon as there is an update.""
+    }
+  ]
+}"
+zero_shot_api,4c21d332a9a519b8,other,product,False,0.98,The customer is complaining about an Oven Toaster Grills (OTG) that stopped working after a month and the service center denying the repair claim due to alleged physical damage.,"Agent: Thank you for calling BrownBox Customer Support. My name is Sarah. How can I assist you today?
+
+Customer: Hi Sarah, my name is Mary. I purchased an Oven Toaster Grills (OTG) from BrownBox, and it stopped working after a month. I raised a repair request, but the service center denied it. I'm very disappointed with this experience.
+
+Agent: I'm sorry to hear that, Mary. I understand your frustration. May I have your order number, please?
+
+Customer: Yes, my order number is BB789012.
+
+Agent: Thank you, Mary. I see that you ordered an OTG from us. May I know what issue you're facing with the product?
+
+Customer: Yes, the OTG stopped working after a month of use. I raised a repair request, but the service center denied it, stating that the product had physical damage.
+
+Agent: I see. I'm sorry that you're facing this issue. We do offer a repair and replacement policy for products that have manufacturing defects. Let me check why the service center denied your request. Please hold on for a moment.
+
+(Customer waits for a minute)
+
+Agent: Thank you for holding, Mary. I apologize for the inconvenience caused. It seems that the service center found physical damage to the OTG, which is not covered under our repair policy. However, we do have a replacement policy for products that have manufacturing defects. I can create a replacement request for you. Is that okay?
+
+Customer: No, that's not okay. I did not cause any physical damage to the OTG. It was working fine, and suddenly it stopped working. I don't understand why I should pay for a replacement when it's not my fault.
+
+Agent: I understand your frustration, Mary. Let me see if I can escalate this issue to our senior support team. They might be able to provide a better solution for you. Please hold on for a moment.
+
+(Customer waits for a minute)
+
+Agent: Thank you for holding, Mary. I have escalated your issue to our senior support team. They will review your case and get back to you within 24-48 hours. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now. But I'm very disappointed with this experience. I hope your senior support team can provide a better solution.
+
+Agent: I understand your disappointment, Mary. Please rest assured that we'll do our best to make it right for you. Is there anything else I can assist you with today?
+
+Customer: No, that's all. Thank you for your help, Sarah.
+
+Agent: You're welcome, Mary. I'm sorry that we couldn't resolve your issue today, but we'll do our best to provide a better solution. If you have any further questions, feel free to reach out to us. Have a great day!
+
+Customer: Thank you, Sarah. You too. Goodbye.
+
+Agent: Goodbye, Mary. Take care!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the issue with the OTG that I purchased from BrownBox?"",
+      ""agent_summary_solution"": ""The agent offered to escalate the issue to the senior support team for a better solution, after acknowledging the customer's frustration with the service center denying the repair request due to physical damage, which is not covered under the repair policy.""
+    }
+  ]
+}"
+zero_shot_api,6211846772604518,other,shipping,False,0.98,"The customer is upset that their washing machine was marked as delivered by the courier but cannot be found anywhere, which directly concerns transit and delivery.","Agent: Thank you for calling BrownBox Customer Support. My name is Alex. How may I assist you today?
+
+Customer: Hi Alex, I'm really frustrated. I received a notification that my washing machine was delivered, but I can't find it anywhere. Can you help me with this?
+
+Agent: I'm sorry to hear that. I can understand how frustrating it could be. Let me check the details of your order. May I have your order number, please?
+
+Customer: Sure, it's 123456.
+
+Agent: Thank you. Please bear with me for a moment while I check the order details.
+
+[Agent puts the customer on hold to check the order details]
+
+Agent: Thank you for waiting. I can see that your order was delivered yesterday at 2:00 PM, and it was marked as delivered by our delivery partner.
+
+Customer: Yes, that's correct. But I haven't received the package.
+
+Agent: I'm sorry about that. Let's try to troubleshoot this. Could you please check if the package was delivered to your neighbors or anyone else in your building?
+
+Customer: I already checked with my neighbors, and no one has seen the package.
+
+Agent: Okay. In that case, I'll raise a complaint with our delivery partner and investigate the matter. We'll also send you an email with the complaint number and further updates on the issue.
+
+Customer: Okay, please do that as soon as possible. I need my washing machine.
+
+Agent: I understand that. I'll do my best to resolve this issue for you. Is there anything else I can assist you with?
+
+Customer: No, that's all for now. Please resolve this issue as soon as possible.
+
+Agent: Sure, I will. Thank you for choosing BrownBox, and have a nice day.
+
+Customer: Thank you. Goodbye.
+
+Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""I'm really frustrated because I received a notification that my washing machine was delivered, but I can't find it anywhere. Can you help me with this?"",
+      ""agent_summary_solution"": ""I'll investigate the matter by raising a complaint with the delivery partner and send you an email with the complaint number and further updates on the issue. I'll do my best to resolve this issue for you.""
+    }
+  ]
+}"
+zero_shot_api,c28022b8b1a5732b,other,shipping,False,0.98,"The customer is contacting support because their order has not arrived past the estimated delivery date, which clearly falls under shipping issues.","Agent: Hello, thank you for calling BrownBox Customer Support. My name is Sarah, how may I assist you today?
+
+Customer: Hi, I'm calling because I haven't received my sweatshirt yet, and the delivery date has passed.
+
+Agent: I'm sorry to hear that, I'd be happy to help you with that. Can I have your order number, please?
+
+Customer: Sure, it's BB987654.
+
+Agent: Thank you, let me check that for you. I see that your order was shipped two days ago, and the delivery date was yesterday. Can you confirm your shipping address for me?
+
+Customer: Yes, it's 123 Main Street.
+
+Agent: Thank you. I'm sorry to hear that you haven't received your item yet. I'd like to check the tracking information to see what's going on. Can you please hold for a moment while I pull up that information?
+
+(Customer on hold for 1-2 minutes)
+
+Agent: Thank you for holding. It looks like the tracking information shows that the item was delivered yesterday at 2:00 pm. Can you please check with your neighbors or anyone else at your address to see if they have received the package on your behalf?
+
+Customer: I already checked with my neighbors, and no one has received the package.
+
+Agent: I'm sorry to hear that. I'd like to initiate an investigation with our shipping carrier to track down your package. Can you please confirm your email address and phone number associated with your account?
+
+Customer: Sure, my email address is johndoe@email.com, and my phone number is 555-123-4567.
+
+Agent: Thank you, John. I will initiate the investigation, and we should hear back from the shipping carrier within 24-48 hours. In the meantime, I'd like to offer you a refund or a replacement for your item. Which would you prefer?
+
+Customer: I would like a replacement, please.
+
+Agent: Okay, I can process that for you right now. I'll place a new order for you, and we'll expedite the shipping to make sure you receive it as soon as possible. Is there anything else I can assist you with?
+
+Customer: No, that's all.
+
+Agent: Alright, John. I'm sorry for the inconvenience, and we'll do our best to make sure you receive your replacement as soon as possible. If you have any further questions or concerns, please don't hesitate to contact us. Have a great day!
+
+Customer: Thanks.
+
+Agent: You're welcome. Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""I haven't received my sweatshirt yet, and the delivery date has passed."",
+      ""agent_summary_solution"": ""Initiated an investigation with the shipping carrier to track down the package, and offered a replacement for the item.""
+    }
+  ]
+}"
+zero_shot_api,ad2455e9ef11a460,returns,product,False,0.9500000000000001,"The customer received the wrong item (table fan instead of a ceiling fan), which falls under product catalog inaccuracy/mistake.","Customer: Hi, I received a wrong item in my order. I ordered a ceiling fan, but I received a table fan instead.
+
+Agent: Hello! I'm sorry to hear that you received the wrong item in your order. My name is Sarah, and I'll be happy to assist you. May I have your order number, please?
+
+Customer: Sure, it's BB876543210.
+
+Agent: Thank you for providing that information. I apologize for any inconvenience this may have caused. Let me check that for you. Could you please hold for a moment while I look into your order?
+
+Customer: Okay, I'll hold.
+
+Agent: Thank you for waiting. I see that you received a table fan instead of a ceiling fan. I'm sorry for the mix-up. I'll be happy to help you with the return and exchange process.
+
+Customer: Okay, thank you.
+
+Agent: We will initiate a return for the table fan and send you a prepaid return label via email. Once you receive the label, please pack the item securely and send it back to us. Once we receive the item, we will issue a full refund to your original payment method.
+
+Customer: What about the ceiling fan I ordered? Can I get it as soon as possible?
+
+Agent: Yes, we can process an exchange for the ceiling fan you ordered. However, the item is currently out of stock. I can place an order for the ceiling fan, and it should be shipped to you within 10 business days.
+
+Customer: Okay, that works for me. Thank you.
+
+Agent: You're welcome! Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help.
+
+Agent: It was my pleasure assisting you. If you have any further questions or concerns, please don't hesitate to contact us. Have a great day!
+
+Customer: Thank you, you too. Goodbye!
+
+Agent: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What are the steps to return the wrong item I received?"",
+      ""agent_summary_solution"": ""To return the wrong item, please wait for the return label that will be sent to your email. Once received, pack the item securely and send it back to us. We will issue a full refund to your original payment method once we receive the item.""
+    },
+    {
+      ""customer_summary_question"": ""When will I receive the ceiling fan I ordered?"",
+      ""agent_summary_solution"": ""The ceiling fan is currently out of stock, but an order can be placed for it. It should be shipped to you within 10 business days.""
+    }
+  ]
+}"
+zero_shot_api,3acf5d92caadd22a,other,shipping,False,0.9500000000000001,"The core issue started with delivery delays and missing parcels in transit, leading to a request for expedited shipping and eventually a refund.","Agent: Thank you for calling BrownBox Customer Support. My name is Jane. How may I assist you today?
+
+Customer: Hi, Jane. I ordered a toy from your website, and it's been two weeks, but I haven't received it yet. Can you tell me where my order is?
+
+Agent: I'm sorry to hear that. May I have your order number, please?
+
+Customer: Sure, it's 123456.
+
+Agent: Thank you. Let me check the status of your order. Please bear with me for a moment.
+
+[Agent puts the customer on hold to check the order status]
+
+Agent: Thank you for waiting. I see that your order is currently in transit and is expected to arrive at your address within the next two days.
+
+Customer: That's not possible. I need the toy for my niece's birthday party, which is tomorrow. Can you expedite the shipping?
+
+Agent: I apologize for the inconvenience, but we cannot expedite the shipping at this time. However, we do offer international shipping for this product. If you would like, I can check the availability of the product in your desired country.
+
+Customer: Yes, please do that.
+
+Agent: Can you please confirm the name of the country and the postal code?
+
+Customer: It's Canada, and the postal code is A1B 2C3.
+
+Agent: Thank you. Let me check the availability of the product in Canada. Please bear with me for a moment.
+
+[Agent puts the customer on hold to check the availability of the product in Canada]
+
+Agent: Thank you for waiting. I'm sorry to inform you that the product is currently out of stock in Canada.
+
+Customer: This is ridiculous! I need the toy for tomorrow. Can't you do anything to help me?
+
+Agent: I understand your frustration, and I'm sorry for the inconvenience caused. Unfortunately, we do not have any other options to expedite the shipping or restock the product in Canada at this time.
+
+Customer: This is unacceptable. I demand a refund!
+
+Agent: I apologize for the inconvenience caused. I will need to escalate your request to our senior team members for further assistance. May I place you on a brief hold while I transfer your call?
+
+Customer: Fine, but make it quick.
+
+[Agent puts the customer on hold to transfer the call to the senior team members]
+
+Agent: Thank you for waiting. I have transferred your call to our senior team members, who will be able to assist you further with your request for a refund. Is there anything else I can assist you with today?
+
+Customer: No, that's all.
+
+Agent: Alright. Thank you for choosing BrownBox, and I apologize again for the inconvenience caused. Have a good day.
+
+Customer: Whatever. Goodbye.
+
+Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""I ordered a toy from your website, and I haven't received it yet. Can you tell me where my order is?"",
+      ""agent_summary_solution"": ""The order is currently in transit and is expected to arrive within the next two days.""
+    },
+    {
+      ""customer_summary_question"": ""Can you expedite the shipping?"",
+      ""agent_summary_solution"": ""I apologize, but we cannot expedite the shipping at this time. However, we do offer international shipping for this product.""
+    },
+    {
+      ""customer_summary_question"": ""Can you check the availability of the product in Canada?"",
+      ""agent_summary_solution"": ""The product is currently out of stock in Canada.""
+    },
+    {
+      ""customer_summary_question"": ""Can you refund my order?"",
+      ""agent_summary_solution"": ""I have transferred your call to our senior team members, who will be able to assist you further with your request for a refund.""
+    }
+  ]
+}"
+zero_shot_api,c012566526c9e034,returns,product,False,0.9500000000000001,"The customer received a defective inverter that was not working out of the box and was mistakenly marked as used, leading to product and quality complaints.","Agent: Thank you for calling BrownBox Customer Support. My name is Mark. How can I assist you?
+
+Customer: Hi Mark, I'm Jack. I have an issue with my recent order.
+
+Agent: Hi Jack, I'm here to help you. Can you please provide me with your order number?
+
+Customer: Sure, my order number is BB123456789.
+
+Agent: Thank you for providing that information, Jack. I see that you ordered an inverter on August 1st. How can I assist you with it?
+
+Customer: I received the inverter yesterday, and it's not working. I want to return it and get a refund.
+
+Agent: I'm sorry to hear that, Jack. Let me check the eligibility of your return and exchange request. Please hold on for a moment while I access the information.
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting, Jack. I have checked the eligibility of your return and exchange request. It appears that the inverter is not eligible for a return or exchange as it has been used and shows signs of damage.
+
+Customer: That's not true, Mark. I received the inverter yesterday, and I haven't used it yet. It's not working out of the box.
+
+Agent: I understand your frustration, Jack. Let me investigate the situation further to provide you with more information. May I place you on hold for a moment?
+
+(Customer is put on hold for a few minutes)
+
+Agent: Thank you for waiting, Jack. I apologize for the delay. It seems that there was a mistake in our system, and the inverter you received was marked as used. I have escalated the issue to our technical department, and they will contact you to resolve the matter. Please accept our apologies for the inconvenience.
+
+Customer: This is ridiculous, Mark. I paid for a new inverter, and I received a used one. What are you going to do to fix this?
+
+Agent: I'm sorry to hear that, Jack. We take these issues very seriously, and we will do everything we can to resolve the situation. I will personally follow up with the technical department and ensure that they contact you as soon as possible to resolve the issue. In the meantime, I can offer you a full refund for the product and the shipping cost as a gesture of goodwill. Would that be acceptable to you, Jack?
+
+Customer: Yes, that's acceptable, Mark. But I want to make sure that I receive a new inverter this time.
+
+Agent: I understand your concern, Jack. We will make sure that you receive a new inverter as soon as possible. Is there anything else I can assist you with?
+
+Customer: No, that's all. I just hope I receive a new inverter soon.
+
+Agent: I understand, Jack. I will keep you updated on the status of your replacement inverter. Thank you for contacting BrownBox Customer Support, and have a good day.
+
+Customer: Alright, thank you, Mark.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""I am having an issue with my recent order"",
+      ""agent_summary_solution"": ""Assisted the customer with a defective inverter received out of the box, offered a full refund and ensured a new inverter will be sent""
+    },
+    {
+      ""customer_summary_question"": ""I would like to return the inverter and get a refund"",
+      ""agent_summary_solution"": ""Investigated the issue, found a mistake in the system, escalated the issue to the technical department, offered a full refund for the product and shipping cost, and ensured a new inverter will be sent""
+    }
+  ]
+}"
+zero_shot_api,9a972aed8da056bd,other,shipping,False,0.9500000000000001,"The customer is inquiring about the order status and delivery timeframe for an electric cooker, which falls under shipping, and ends the call expressing satisfaction with the help received.","Agent: Thank you for calling BrownBox Customer Support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah, I'm calling to check the confirmation of my order for an electric cooker.
+
+Agent: Sure, I'd be happy to help you with that. May I have your order number, please?
+
+Customer: Yes, it's 123456.
+
+Agent: Thank you for providing the order number. Let me check the status of your order. Please bear with me for a moment.
+
+[Agent puts the customer on hold for a minute]
+
+Agent: Thank you for waiting. I have checked the status of your order, and I can confirm that it has been confirmed and is being processed. You should receive it within the next 3-5 business days.
+
+Customer: That's great news. Thank you for your help.
+
+Agent: You're welcome. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now. Thank you.
+
+Agent: It was my pleasure assisting you. If you have any other questions or concerns, feel free to reach out to us. Have a great day!
+
+Customer: Thank you. You too. Goodbye!
+
+Agent: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""I'm calling to check the confirmation of my order for an electric cooker."",
+      ""agent_summary_solution"": ""I have checked the status of your order, and I can confirm that it has been confirmed and is being processed. You should receive it within the next 3-5 business days.""
+    }
+  ]
+}"
+zero_shot_api,c5259a9da14d9842,other,billing,False,0.9500000000000001,The customer is disputing an invoice charge and seeking a refund for an unwanted warranty addition.,"Agent: Thank you for calling BrownBox Customer Support. My name is John. How can I assist you today?
+
+Customer: Hi John, I'm calling because I received an invoice for my recent purchase of a washing machine, and I think I've been overcharged.
+
+Agent: I'm sorry to hear that. Can you please provide me with your order number and the amount you were charged?
+
+Customer: Sure, my order number is BB1234567, and I was charged $800, but I think the correct amount should have been $750.
+
+Agent: Thank you for the information. Let me check your order details to see where the discrepancy lies. Please bear with me for a moment.
+
+[Agent puts the customer on hold to check the order details]
+
+Agent: Thank you for waiting. I have reviewed your order, and it appears that the extra charge is for the extended warranty you purchased with the washing machine. The warranty costs $50 and was added to your total bill. However, I understand that you may not have been aware of this charge, and I apologize for any confusion or inconvenience caused.
+
+Customer: I don't remember selecting an extended warranty. Can you please remove it from my bill and refund me the $50?
+
+Agent: I'm sorry, but I'm not authorized to remove the warranty charge from your bill. However, I can transfer you to our billing department, and they will be able to assist you further with this issue. Would you like me to transfer you now?
+
+Customer: Yes, please do.
+
+[Agent transfers the call to the billing department]
+
+Billing Agent: Hello, this is the billing department. How may I assist you?
+
+Customer: Hi, I received an invoice for my recent purchase of a washing machine, and I think I've been overcharged for an extended warranty that I didn't select. Can you please help me with this?
+
+Billing Agent: I'm sorry to hear that. Can you please provide me with your order number and the amount you were charged?
+
+Customer: Sure, my order number is BB1234567, and I was charged $800, but I think the correct amount should have been $750.
+
+Billing Agent: Thank you for the information. Let me check your order details to see where the discrepancy lies. Please bear with me for a moment.
+
+[Billing Agent puts the customer on hold to check the order details]
+
+Billing Agent: Thank you for waiting. I have reviewed your order, and it appears that the extra charge is for the extended warranty you purchased with the washing machine. The warranty costs $50 and was added to your total bill. However, if you did not select this warranty, we can remove it from your bill and refund you the $50. Can you please confirm if you would like us to do so?
+
+Customer: Yes, please remove the warranty from my bill and refund me the $50.
+
+Billing Agent: Noted. I have processed the refund, and you should see the amount credited to your account within the next 3-5 business days. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help.
+
+Billing Agent: You're welcome. If you have any further questions or concerns, please don't hesitate to contact us. Have a great day!
+
+Customer: Thank you, you too. Goodbye.
+
+Billing Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the issue with the invoice for my recent purchase of a washing machine?"",
+      ""agent_summary_solution"": ""The customer was overcharged for the washing machine due to an extended warranty that they did not select. The billing department will remove the warranty from the bill and refund the customer $50.""
+    }
+  ]
+}"
+zero_shot_api,595719ee683f8e19,other,product,False,0.9500000000000001,"The issue involves a discrepancy in the product warranty terms listed on the website, which falls under product catalog inaccuracies.","Agent: Thank you for calling BrownBox Customer Support. My name is Sarah. How may I assist you today?
+
+Customer: Hi Sarah, I recently purchased a water purifier from your website, and I noticed that the warranty terms on your website do not match the ones on the brand's website. I'm not happy about this. 
+
+Agent: I'm sorry to hear that, let me check this for you. Can you please provide me with your order number and the brand name of the water purifier?
+
+Customer: Yes, my order number is 123456, and the brand name is AquaPure.
+
+Agent: Thank you for providing the details. I apologize for the inconvenience caused. I can understand how frustrating it can be when warranty terms are not matching. Let me check this with my supervisor to ensure that we provide you with accurate information. Can you please hold on for a moment?
+
+Customer: Okay, I'll hold.
+
+[Agent puts the customer on hold and checks with the supervisor]
+
+Agent: Thank you for your patience. I have confirmed with my supervisor that the warranty terms on our website for AquaPure water purifiers are incorrect. We will update it soon. However, the warranty terms on the brand's website are accurate. I apologize for the confusion caused.
+
+Customer: That's not acceptable. I purchased the water purifier based on the warranty terms mentioned on your website. What can you do to fix this?
+
+Agent: I understand your concern, and I'm sorry for the inconvenience caused. As a goodwill gesture, we can offer you an extended warranty period of six months. Would that be okay for you?
+
+Customer: Okay, that sounds fair. Can you please confirm the extended warranty period in writing?
+
+Agent: Sure, I will send you an email with the details of the extended warranty period. Can you please provide me with your email address?
+
+Customer: Yes, my email address is john.doe@email.com.
+
+Agent: Thank you for providing the email address. You will receive an email from us shortly. Is there anything else I can assist you with today?
+
+Customer: No, that's all for now. Thank you for your help, Sarah.
+
+Agent: You're welcome, John. I apologize again for the inconvenience caused. If you have any further questions or need assistance in the future, feel free to reach out to us. Have a great day!
+
+Customer: You too, Sarah. Goodbye!
+
+Agent: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What can I assist you with today?"",
+      ""agent_summary_solution"": ""The agent provided a solution to the customer's issue by offering an extended warranty period of six months for the water purifier, as the warranty terms on the website were incorrect. The agent confirmed the extended warranty period in writing and sent it to the customer's email address.""
+    }
+  ]
+}"
+zero_shot_api,3ad4ae55966a8704,other,product,False,0.9500000000000001,"The ticket concerns a discrepancy in the warranty terms listed on the website versus the actual product warranty, which falls under catalog inaccuracies and product details.","Agent: Thank you for calling BrownBox Customer Support. My name is Rachel. How can I assist you today?
+
+Customer: Hi Rachel, I recently purchased an electric kettle from your website. I noticed that the warranty terms mentioned on your website are different from the ones mentioned on the brand's website. Can you please help me with this?
+
+Agent: I'm sorry to hear that you are facing issues with the warranty terms. I'll definitely assist you with this. Can you please provide me with your order number and the brand's name?
+
+Customer: Yes, my order number is BB789012, and the brand's name is ABC.
+
+Agent: Thank you for providing the details. Can you please let me know what is the difference in the warranty terms that you noticed?
+
+Customer: On your website, it mentions that the warranty period is for 2 years, whereas on the brand's website, it mentions that the warranty period is for 1 year only.
+
+Agent: I understand your concern. Let me check with our team to get clarity on this. May I please put you on hold for a few minutes?
+
+Customer: Sure, go ahead.
+
+(Agent puts the customer on hold and checks with the team)
+
+Agent: Thank you for holding. I apologize for the inconvenience caused. I have checked with our team, and they have informed me that the warranty terms mentioned on our website are incorrect. The actual warranty period for the electric kettle is for 1 year only.
+
+Customer: That's disappointing. I specifically chose your website because of the 2-year warranty mentioned on your website. Can you please help me with this?
+
+Agent: I completely understand your concern. We always try to provide accurate information on our website, but sometimes there can be discrepancies. I'll check with my team if we can offer any compensation or discount for the inconvenience caused.
+
+Customer: Okay, that would be helpful.
+
+(Agent checks with the team)
+
+Agent: I'm sorry, but we are unable to offer any compensation or discount for this issue. However, I can assure you that we will update the warranty terms on our website to avoid any confusion in the future.
+
+Customer: Alright, I guess that's the best you can do. Can you please confirm the warranty period for my electric kettle?
+
+Agent: Yes, the warranty period for your electric kettle is for 1 year from the date of purchase. If you face any issues with the product during this period, please feel free to contact us, and we'll assist you with the warranty claim process.
+
+Customer: Okay, thank you for your help.
+
+Agent: You're welcome. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you.
+
+Agent: You're welcome. Have a great day!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the warranty period for the electric kettle I purchased from BrownBox?"",
+      ""agent_summary_solution"": ""The warranty period for your electric kettle is 1 year from the date of purchase.""
+    },
+    {
+      ""customer_summary_question"": ""Why is there a discrepancy between the warranty terms mentioned on the BrownBox website and the brand's website?"",
+      ""agent_summary_solution"": ""The warranty terms mentioned on the BrownBox website were incorrect, and the actual warranty period for the electric kettle is 1 year only.""
+    },
+    {
+      ""customer_summary_question"": ""Is there any compensation or discount available for the incorrect warranty information provided on the BrownBox website?"",
+      ""agent_summary_solution"": ""Unfortunately, no compensation or discount is available for this issue. However, BrownBox will update the warranty terms on their website to avoid any confusion in the future.""
+    }
+  ]
+}"
+zero_shot_api,622381962d2dc51f,returns,shipping,False,0.9500000000000001,The customer is coordinating the delivery/pickup method for their ordered television with the shipping/fulfillment team.,"Customer: Hello, I want to know about the pickup process for a television I ordered from BrownBox.
+
+Agent: Good afternoon, thank you for contacting BrownBox customer support. My name is Alex. I'll be happy to help you with the pickup process. May I have your order number, please?
+
+Customer: Sure, it's 987654321.
+
+Agent: Thank you, let me check your order. Can you please confirm the model number of the television you ordered?
+
+Customer: It's a Samsung 55-inch 4K TV.
+
+Agent: Great, thank you for the information. I see that you've selected our standard shipping option, which means your TV will be delivered to your doorstep. However, if you'd like to schedule a pickup, we can arrange that for you. Do you want to proceed with the pickup process?
+
+Customer: Yes, please.
+
+Agent: Okay, to schedule a pickup, we need to arrange a date and time that works for you. Can you please provide me with your preferred date and time?
+
+Customer: I'm available on Friday between 10 am to 2 pm.
+
+Agent: I'm sorry, but we don't have any available slots for Friday. Would you be available on Saturday between 10 am to 2 pm?
+
+Customer: Yes, that works for me.
+
+Agent: Great, I'll schedule a pickup for Saturday between 10 am to 2 pm. Please note that our pickup team will contact you before arriving at your location. Can you please confirm your address for the pickup?
+
+Customer: Sure, my address is 123 Main Street.
+
+Agent: Thank you, I've updated the pickup details in your order. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for your help.
+
+Agent: You're welcome. If you have any further questions or concerns, please don't hesitate to contact us. Have a great day!
+
+Customer: You too, Alex. Goodbye.
+
+Agent: Goodbye!
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the process for picking up a television ordered from BrownBox?"",
+      ""agent_summary_solution"": ""The customer's television, a Samsung 55-inch 4K TV, was delivered using the standard shipping option. To schedule a pickup, the customer was required to provide a preferred date and time. The pickup was scheduled for Saturday between 10 am to 2 pm, and the customer's address was updated in the order for the pickup team.""
+    }
+  ]
+}"
+zero_shot_api,466705b98e1fe5b2,other,shipping,False,0.9500000000000001,The customer's primary inquiry is about delivery speeds and shipping options for a refrigerator.,"Customer: Hi, I'm looking to purchase a refrigerator from BrownBox, but I need it to be delivered faster. Do you have any expedited delivery options available?
+
+Agent: Hello! Thank you for contacting BrownBox customer support. My name is Tom. I'd be happy to assist you with your inquiry. May I have your name and email address, please?
+
+Customer: Sure, my name is Lisa and my email is lisa@email.com.
+
+Agent: Thank you, Lisa. I hope you're having a great day so far. To answer your question, we do offer expedited delivery options for some of our products, including refrigerators. Would you like me to check if that option is available for the specific model you're interested in?
+
+Customer: Yes, please. I need the refrigerator as soon as possible.
+
+Agent: I understand, Lisa. May I have the model number of the refrigerator you're interested in?
+
+Customer: Yes, it's RFR1234.
+
+Agent: Thank you. Please bear with me for a moment while I check the availability of expedited delivery for this model.
+
+(Customer is put on hold for a minute.)
+
+Agent: Thank you for waiting, Lisa. I'm sorry to inform you that expedited delivery is not currently available for the RFR1234 model. However, we do offer standard delivery, which usually takes 3-5 business days. Would that work for you?
+
+Customer: I was hoping to get it sooner, but I guess that will have to do. Can you give me an estimate of when it will be delivered?
+
+Agent: Sure, Lisa. If you place the order today, it should be delivered within 3-5 business days. However, please note that delivery times may vary depending on your location and other factors. I can also provide you with a tracking number once the order is shipped so that you can monitor its progress.
+
+Customer: That sounds good. Can you help me place the order now?
+
+Agent: Absolutely. I can assist you with placing the order. May I have your billing and shipping address, please?
+
+(They proceed to place the order together.)
+
+Agent: Thank you for placing your order, Lisa. You should receive a confirmation email shortly. Is there anything else I can assist you with today?
+
+Customer: No, that's all. Thank you for your help, Tom.
+
+Agent: You're welcome, Lisa. It was my pleasure to assist you. If you have any further questions or concerns, feel free to contact us. Have a great day!
+
+Customer: You too, Tom. Goodbye.
+
+Agent: Goodbye, Lisa.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""What is the name of the customer?"",
+      ""agent_summary_solution"": ""The customer's name is Lisa.""
+    },
+    {
+      ""customer_summary_question"": ""What is the customer's email address?"",
+      ""agent_summary_solution"": ""The customer's email address is [lisa@email.com](mailto:lisa@email.com).""
+    },
+    {
+      ""customer_summary_question"": ""What is the customer looking for?"",
+      ""agent_summary_solution"": ""The customer is looking to purchase a refrigerator from BrownBox and needs it delivered faster.""
+    },
+    {
+      ""customer_summary_question"": ""Does BrownBox offer expedited delivery options?"",
+      ""agent_summary_solution"": ""BrownBox offers expedited delivery options for some products, including refrigerators.""
+    },
+    {
+      ""customer_summary_question"": ""What is the model number of the refrigerator the customer is interested in?"",
+      ""agent_summary_solution"": ""The model number of the refrigerator the customer is interested in is RFR1234.""
+    },
+    {
+      ""customer_summary_question"": ""Is expedited delivery available for the RFR1234 model?"",
+      ""agent_summary_solution"": ""Expedited delivery is not currently available for the RFR1234 model.""
+    },
+    {
+      ""customer_summary_question"": ""What is the estimated delivery time for the RFR1234 model?"",
+      ""agent_summary_solution"": ""If the customer places the order today, it should be delivered within 3-5 business days.""
+    },
+    {
+      ""customer_summary_question"": ""What is the billing and shipping address of the customer?"",
+      ""agent_summary_solution"": ""Not provided in the conversation.""
+    }
+  ]
+}"
+zero_shot_api,dcb7962ed73fbe1c,other,product,False,0.9500000000000001,"The customer is inquiring about product availability and catalog stock for shoes, and successfully found an alternative with the help of the agent, ending the interaction on a positive and appreciative note.","Agent: Hello, thank you for calling BrownBox Customer Support. My name is Rachel, how may I assist you today?
+
+Customer: Hi Rachel, I was browsing your website for a pair of shoes, and I noticed that the one I want is currently out of stock. Can I still order it?
+
+Agent: I'm sorry to hear that the shoes you want are out of stock. Can I have the name or item number of the shoes you're looking for?
+
+Customer: Yes, it's the Adidas Ultraboost 21 in black, item number 123456.
+
+Agent: Thank you for providing that information. I'm sorry to inform you that the shoes are currently out of stock and temporarily unavailable. However, we do have similar shoes that you might be interested in. Would you like me to check them out for you?
+
+Customer: Yes, please. I really want a pair of comfortable running shoes.
+
+Agent: Absolutely. Let me check our inventory for you. (After a brief hold) I found a pair of Nike Air Zoom Pegasus 38 in black, which is a great alternative to the Adidas Ultraboost 21. Would you like me to place an order for you?
+
+Customer: Yes, that sounds good. Can you tell me when the Adidas Ultraboost 21 will be back in stock?
+
+Agent: Unfortunately, I don't have an exact date for when the shoes will be back in stock. However, we do receive new shipments every week, so I suggest checking our website regularly to see if they become available.
+
+Customer: Okay, I'll do that. Thank you for your help.
+
+Agent: You're welcome. Is there anything else I can assist you with?
+
+Customer: No, that's all. Thank you for helping me find an alternative pair of shoes.
+
+Agent: It was my pleasure assisting you. If you have any further questions or concerns, please don't hesitate to contact us. Have a great day!
+
+Customer: You too. Goodbye.
+
+Agent: Goodbye.
+
+{
+  ""knowledge"": [
+    {
+      ""customer_summary_question"": ""Can I still order the Adidas Ultraboost 21 in black, item number 123456 even if it's out of stock?"",
+      ""agent_summary_solution"": ""I'm sorry, but the Adidas Ultraboost 21 in black, item number 123456 is currently out of stock and temporarily unavailable. However, I can suggest a similar pair of Nike Air Zoom Pegasus 38 in black as an alternative. I cannot provide an exact date for when the Adidas Ultraboost 21 will be back in stock, but I recommend checking the website regularly for updates.""
+    }
+  ]
+}"
