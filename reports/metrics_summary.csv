@@ -1,3 +1,4 @@
 model_key,model,n_rows,root_cause_macro_f1,root_cause_weighted_f1,root_cause_acc,schema_validity_rate,enum_compliance_rate,latency_p50_ms,latency_p95_ms,sentiment_macro_f1,sentiment_acc
+fine_tuned_encoder,Fine-Tuned Encoder,150,0.4297,0.775,0.8067,1.0,1.0,79.9,79.9,,
 zero_shot_api,Zero-Shot API,150,0.3441,0.4465,0.4067,0.8667,0.8667,1438.28,30731.59,0.2385,0.4133
 few_shot_api,Few-Shot API,150,0.3356,0.4428,0.4067,0.9,0.9,1330.05,35403.42,0.2826,0.5267
