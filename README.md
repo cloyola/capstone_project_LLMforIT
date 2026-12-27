@@ -9,7 +9,7 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
-
+```
 
 If PowerShell blocks script activation, run:
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
@@ -18,16 +18,16 @@ For the fine-tuned encoder on a CPU-only Windows machine, install the CPU wheel 
 
 ```powershell
 pip install torch --index-url [https://download.pytorch.org/whl/cpu](https://download.pytorch.org/whl/cpu)
-
+```
 
 ### 2. Configure API Key
 
 Create a .env file in the repository root (ensure .env is listed in .gitignore) [or export it in the current PowerShell session]:
 
 Code snippet
-
+```
 GEMINI_API_KEY=your_api_key_here
-
+```
 
 (Session-only alternative: $env:GEMINI_API_KEY = "your_api_key_here")
 
