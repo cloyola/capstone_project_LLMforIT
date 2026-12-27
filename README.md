@@ -12,7 +12,9 @@ pip install -r requirements.txt
 ```
 
 If PowerShell blocks script activation, run:
+```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
 
 For the fine-tuned encoder on a CPU-only Windows machine, install the CPU wheel of PyTorch before running src/train_encoder.py:
 
@@ -36,27 +38,42 @@ GEMINI_API_KEY=your_api_key_here
 
 Run these commands sequentially from the repo root:
 
-# 1. Inspect and snapshot the Hugging Face dataset
+#### 1. Inspect and snapshot the Hugging Face dataset
+```powershell
 python src/inspect_data.py
+```
 
-# 2. Normalize schema, deduplicate, and create stratified 70/15/15 splits
+
+#### 2. Normalize schema, deduplicate, and create stratified 70/15/15 splits
+```powershell
 python src/prepare_splits.py --raw-path data/raw/hf_snapshot.parquet --out-dir data/processed
+```
 
-# 3. Baseline 0 — TF-IDF + Logistic Regression
+#### 3. Baseline 0 — TF-IDF + Logistic Regression
+```powershell
 python src/train_tfidf.py
+```
 
-# 4. Baseline 1 — Gemini API (smoke test first, then full zero-shot & few-shot)
+#### 4. Baseline 1 — Gemini API (smoke test first, then full zero-shot & few-shot)
+
+```powershell
 python src/run_api_baseline.py --mode zero-shot --limit 5
 python src/run_api_baseline.py --mode zero-shot
 python src/run_api_baseline.py --mode few-shot --shots-per-class 1
+```
 
-# 5. Baseline 2 — Fine-tuned DistilBERT encoder
-# (Use --epochs 2 --batch-size 8 --max-length 192 on CPU-only machines)
+
+#### 5. Baseline 2 — Fine-tuned DistilBERT encoder
+(Use --epochs 2 --batch-size 8 --max-length 192 on CPU-only machines)
+```powershell
 python src/train_encoder.py --epochs 3 --batch-size 16
+```
 
-# 6. Consolidated evaluation & error-slice report
+#### 6. Consolidated evaluation & error-slice report
+
+```powershell
 python src/evaluate.py --test-path data/processed/test.parquet --preds-dir reports/predictions --out-dir reports
-
+```
 
 
 
