@@ -1,8 +1,64 @@
-## Setup & Reproduction (VS Code / Windows PowerShell)
+# Customer Support Root-Cause Classification
 
-### 1. Environment & Dependencies
+This capstone project compares approaches for automatically triaging e-commerce support tickets. Given ticket text, each model predicts a **root-cause category** and, where supported, a **sentiment**.
 
-Open `D:\Github\capstone_project_LLMforIT` in VS Code and run the following in the integrated PowerShell terminal:
+The goal is not only to produce predictions, but to practice the full machine-learning workflow:
+
+1. Prepare and inspect real support data.
+2. Create reproducible train, validation, and test sets.
+3. Build baseline and fine-tuned classifiers.
+4. Evaluate accuracy, speed, and structured-output quality.
+5. Inspect mistakes to identify ambiguous or difficult cases.
+
+## Learning Objectives
+
+By following this project, you will learn how to:
+
+- normalize inconsistent text labels into a fixed taxonomy;
+- prevent duplicate tickets and evaluate each model on unseen data;
+- compare prompting strategies with a fine-tuned neural encoder;
+- measure both classification quality and API/latency behavior; and
+- use confusion matrices and error slices to understand model failures.
+
+## Project Taxonomy
+
+The allowed `root_cause` labels are:
+
+| Label | Example ticket issue |
+|---|---|
+| `shipping` | Delivery delays, tracking, courier problems, or missing parcels |
+| `billing` | Charges, invoices, failed payments, taxes, or promo codes |
+| `returns` | Refunds, exchanges, cancellations, or RMA requests |
+| `product` | Defects, damage, sizing, catalog errors, or quality complaints |
+| `account` | Login, password reset, profile, authentication, or security |
+| `other` | A valid ticket that does not fit the categories above |
+
+Allowed sentiments are `positive`, `neutral`, `negative`, and `mixed`.
+
+## Repository Workflow
+
+```text
+raw dataset
+    |
+    v
+inspect_data.py --> data/raw/hf_snapshot.parquet
+    |
+    v
+prepare_splits.py --> train / validation / test Parquet files
+    |
+    +--> run_api_baseline.py --> zero-shot and few-shot API predictions
+    |
+    +--> train_encoder.py --> fine-tuned DistilBERT predictions
+    |
+    v
+evaluate.py --> metrics, confusion matrices, and error analysis
+```
+
+## Windows and VS Code Setup
+
+Open this repository in VS Code and use **Terminal > New Terminal**. The commands below assume PowerShell is open at the repository root.
+
+### 1. Create an isolated Python environment
 
 ```powershell
 python -m venv .venv
@@ -11,93 +67,137 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-If PowerShell blocks script activation, run:
+If PowerShell blocks activation, permit local virtual-environment scripts for the current Windows user:
+
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
-For the fine-tuned encoder on a CPU-only Windows machine, install the CPU wheel of PyTorch before running src/train_encoder.py:
+If you plan to train the encoder on a CPU-only machine, install the CPU build of PyTorch:
 
 ```powershell
-pip install torch --index-url [https://download.pytorch.org/whl/cpu](https://download.pytorch.org/whl/cpu)
+pip install torch --index-url https://download.pytorch.org/whl/cpu
 ```
 
-### 2. Configure API Key
+### 2. Configure the Gemini API
 
-Create a .env file in the repository root (ensure .env is listed in .gitignore) [or export it in the current PowerShell session]:
+Create a `.env` file in the repository root:
 
-Code snippet
-```
+```dotenv
 GEMINI_API_KEY=your_api_key_here
 ```
 
-(Session-only alternative: $env:GEMINI_API_KEY = "your_api_key_here")
+For the current PowerShell session only, use:
 
+```powershell
+$env:GEMINI_API_KEY = "your_api_key_here"
+```
 
-### 3. Run the End-to-End Pipeline
+Do not commit the API key. The repository `.gitignore` already excludes `.env`.
 
-Run these commands sequentially from the repo root:
+## Run the Pipeline
 
-#### 1. Inspect and snapshot the Hugging Face dataset
+### 1. Download and snapshot the source dataset
+
+This step downloads `rjac/e-commerce-customer-support-qa` and saves a local raw snapshot.
+
 ```powershell
 python src/inspect_data.py
 ```
 
+### 2. Clean and split the data
 
-#### 2. Normalize schema, deduplicate, and create stratified 70/15/15 splits
+The preparation script:
+
+- finds the available text and label columns;
+- joins related text fields;
+- creates a stable ticket ID;
+- removes duplicate tickets;
+- normalizes root-cause and sentiment values;
+- marks likely ambiguous rows; and
+- creates stratified 70% / 15% / 15% train, validation, and test splits.
+
 ```powershell
 python src/prepare_splits.py --raw-path data/raw/hf_snapshot.parquet --out-dir data/processed
 ```
 
-#### 3. Baseline 0 — TF-IDF + Logistic Regression
-```powershell
-python src/train_tfidf.py
-```
+The random seed is `42` by default. To preserve reproducibility, use the same seed in later steps.
 
-#### 4. Baseline 1 — Gemini API (smoke test first, then full zero-shot & few-shot)
+### 3. Run Gemini baselines
+
+First run a small smoke test:
 
 ```powershell
 python src/run_api_baseline.py --mode zero-shot --limit 5
+```
+
+Then run the complete zero-shot baseline:
+
+```powershell
 python src/run_api_baseline.py --mode zero-shot
+```
+
+Finally, run the few-shot baseline with one training example per root-cause class:
+
+```powershell
 python src/run_api_baseline.py --mode few-shot --shots-per-class 1
 ```
 
+Few-shot examples are sampled only from `train.parquet`, so test tickets are not used to construct prompts.
 
-#### 5. Baseline 2 — Fine-tuned DistilBERT encoder
-(Use --epochs 2 --batch-size 8 --max-length 192 on CPU-only machines)
+### 4. Train the local encoder
+
+The encoder is `distilbert-base-uncased`, fine-tuned to predict `root_cause`.
+
+For a CPU-only machine, use a smaller configuration to reduce memory use:
+
+```powershell
+python src/train_encoder.py --epochs 2 --batch-size 8 --max-length 192
+```
+
+For a GPU-equipped machine, the default configuration can be used:
+
 ```powershell
 python src/train_encoder.py --epochs 3 --batch-size 16
 ```
 
-#### 6. Consolidated evaluation & error-slice report
+Training outputs and model checkpoints are written to `checkpoints/distilbert_root_cause/`.
+
+### 5. Compare all available models
 
 ```powershell
 python src/evaluate.py --test-path data/processed/test.parquet --preds-dir reports/predictions --out-dir reports
 ```
 
+The evaluator loads prediction files automatically. Prediction files that have not been generated are skipped and reported in the terminal.
 
+## Generated Files
 
+| Stage | Output | Purpose |
+|---|---|---|
+| Dataset snapshot | `data/raw/hf_snapshot.parquet` | Local copy of the Hugging Face dataset |
+| Prepared data | `data/processed/train.parquet` | Training examples |
+| Prepared data | `data/processed/val.parquet` | Validation examples for model selection |
+| Prepared data | `data/processed/test.parquet` | Held-out examples for final evaluation |
+| Gemini predictions | `reports/predictions/zero_shot_api.jsonl` | Zero-shot API predictions |
+| Gemini predictions | `reports/predictions/few_shot_api.jsonl` | Few-shot API predictions |
+| Encoder predictions | `reports/predictions/fine_tuned_encoder.parquet` | Fine-tuned encoder predictions |
+| Evaluation summary | `reports/metrics_summary.csv` | Comparison of model metrics |
+| Detailed evaluation | `reports/metrics_detail.json` | Per-class precision, recall, and F1 |
+| Confusion matrices | `reports/confusion_matrices/*.png` | Visual comparison of prediction mistakes |
+| Error analysis | `reports/error_slices.csv` | Ambiguous or high-confidence misclassified tickets |
 
-### 4. Expected Outputs
+## Understanding the Metrics
 
-After all steps complete, verify these artifacts exist:
+- **Accuracy** measures the fraction of tickets classified correctly.
+- **Macro-F1** gives every root-cause class equal weight.
+- **Weighted-F1** weights each class by the number of true tickets.
+- **Schema validity** indicates whether an API result followed the required Pydantic/JSON structure.
+- **Enum compliance** indicates whether predicted values belong to the allowed labels.
+- **Latency p50/p95** summarize typical and slower response times; p95 means 95% of measured requests completed within that time.
 
-Stage,Expected Output Path(s),Contents
-Data snapshot,data/raw/hf_snapshot.parquet,Raw copy of rjac/e-commerce-customer-support-qa
-Processed splits,"data/processed/{train,val,test}.parquet","Deduplicated, stratified splits with ticket_id, root_cause, sentiment, is_ambiguous"
-TF-IDF predictions,reports/predictions/tfidf.parquet,"Baseline predictions, confidence, latency"
-Gemini API predictions,"reports/predictions/{zero_shot_api,few_shot_api}.jsonl","Structured predictions, schema_valid, rationale, latency_ms"
-Encoder predictions,reports/predictions/fine_tuned_encoder.parquet,"Fine-tuned predictions, confidence, latency"
-Evaluation summary,"reports/metrics_summary.csv, reports/metrics_detail.json","Macro-F1, Weighted-F1, accuracy, schema/enum validity, p50/p95 latency"
-Visuals & error audit,"reports/confusion_matrices/*.png, reports/error_slices.csv",Per-model confusion matrices and top misclassified tickets
+Macro-F1 is especially useful here because support categories may contain different numbers of examples.
 
+## Current Baseline Status
 
-
-
-If you're setting up a fresh virtual environment in VS Code on Windows, [How to Create and Activate venv (Python Virtual Environment) in VS Code](https://www.youtube.com/watch?v=ZV8UgirnQzo) walks through creating and activating the `.venv` folder step by step.
-
-<ElicitationsGroup message="Want to polish any remaining repo files before submitting?">
-  <Elicitation label="Create a .gitignore for data, venv, and checkpoints" query="Write a .gitignore for D:\Github\capstone_project_LLMforIT covering .env, .venv, data/raw, checkpoints, and reports/confusion_matrices."/>
-  <Elicitation label="Draft the final capstone results and error-analysis section" query="Write a concise capstone report template summarizing TF-IDF, Zero-Shot API, Few-Shot API, and Fine-Tuned Encoder results with error-slice discussion."/>
-  <Elicitation label="Add a pytest smoke test for splits and schemas" query="Write a pytest smoke test checking zero ticket_id overlap across train/val/test splits and TicketAnalysis schema validation."/>
-</ElicitationsGroup>
+The repository includes two Gemini baselines and a fine-tuned DistilBERT baseline. A TF-IDF implementation is referenced by the evaluator, but no `src/train_tfidf.py` script is currently present, so evaluation skips TF-IDF unless that prediction file is added.
