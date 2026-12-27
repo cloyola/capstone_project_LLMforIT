@@ -1,4 +1,55 @@
 {
+  "tfidf": {
+    "account": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 23.0
+    },
+    "billing": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "other": {
+      "precision": 0.9154929577464789,
+      "recall": 0.8904109589041096,
+      "f1-score": 0.9027777777777778,
+      "support": 73.0
+    },
+    "product": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "returns": {
+      "precision": 0.8666666666666667,
+      "recall": 0.9069767441860465,
+      "f1-score": 0.8863636363636364,
+      "support": 43.0
+    },
+    "shipping": {
+      "precision": 0.7272727272727273,
+      "recall": 0.7272727272727273,
+      "f1-score": 0.7272727272727273,
+      "support": 11.0
+    },
+    "accuracy": 0.9,
+    "macro avg": {
+      "precision": 0.5849053919476455,
+      "recall": 0.5874434050604805,
+      "f1-score": 0.5860690235690235,
+      "support": 150.0
+    },
+    "weighted avg": {
+      "precision": 0.9006510172143976,
+      "recall": 0.9,
+      "f1-score": 0.9001094276094276,
+      "support": 150.0
+    }
+  },
   "zero_shot_api": {
     "account": {
       "precision": 0.8636363636363636,
